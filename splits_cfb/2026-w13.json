@@ -787,6 +787,14 @@
      "bets_b": 35,
      "money_a": 71,
      "money_b": 29
+    },
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 14.0,
+     "bets_a": 56,
+     "bets_b": 44,
+     "money_a": 63,
+     "money_b": 37
     }
    ]
   },
@@ -861,6 +869,14 @@
      "bets_b": 27,
      "money_a": 72,
      "money_b": 28
+    },
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": -13.5,
+     "bets_a": 78,
+     "bets_b": 22,
+     "money_a": 79,
+     "money_b": 21
     }
    ]
   },
@@ -1074,6 +1090,14 @@
      "bets_b": 63,
      "money_a": 24,
      "money_b": 76
+    },
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 9.5,
+     "bets_a": 37,
+     "bets_b": 63,
+     "money_a": 29,
+     "money_b": 71
     }
    ]
   },
@@ -1137,6 +1161,14 @@
      "bets_b": 43,
      "money_a": 27,
      "money_b": 73
+    },
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": -21.5,
+     "bets_a": 72,
+     "bets_b": 28,
+     "money_a": 37,
+     "money_b": 63
     }
    ]
   },
@@ -1158,6 +1190,14 @@
      "bets_b": 74,
      "money_a": 13,
      "money_b": 87
+    },
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 6.0,
+     "bets_a": 29,
+     "bets_b": 71,
+     "money_a": 39,
+     "money_b": 61
     }
    ]
   },
@@ -1179,6 +1219,14 @@
      "bets_b": 67,
      "money_a": 28,
      "money_b": 72
+    },
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 23.5,
+     "bets_a": 27,
+     "bets_b": 73,
+     "money_a": 17,
+     "money_b": 83
     }
    ]
   },
@@ -1200,6 +1248,14 @@
      "bets_b": 87,
      "money_a": 31,
      "money_b": 69
+    },
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 3.5,
+     "bets_a": 26,
+     "bets_b": 74,
+     "money_a": 49,
+     "money_b": 51
     }
    ]
   },
@@ -1512,6 +1568,97 @@
      "bets_b": 48,
      "money_a": 44,
      "money_b": 56
+    }
+   ]
+  },
+  "San Diego State@Washington State": {
+   "kickoff_utc": "2026-11-28T23:30:00Z",
+   "spread": [
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 3.5,
+     "bets_a": 57,
+     "bets_b": 43,
+     "money_a": 25,
+     "money_b": 75
+    }
+   ]
+  },
+  "Washington@Oregon": {
+   "kickoff_utc": "2026-11-29T00:30:00Z",
+   "spread": [
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 13.5,
+     "bets_a": 43,
+     "bets_b": 57,
+     "money_a": 26,
+     "money_b": 74
+    }
+   ]
+  },
+  "Pittsburgh@California": {
+   "kickoff_utc": "2026-11-29T00:30:00Z",
+   "spread": [
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": -9.5,
+     "bets_a": 60,
+     "bets_b": 40,
+     "money_a": 62,
+     "money_b": 38
+    }
+   ]
+  },
+  "Nevada@UNLV": {
+   "kickoff_utc": "2026-11-29T02:00:00Z",
+   "spread": [
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 4.5,
+     "bets_a": 22,
+     "bets_b": 78,
+     "money_a": 27,
+     "money_b": 73
+    }
+   ]
+  },
+  "Texas State@Utah State": {
+   "kickoff_utc": "2026-11-29T02:30:00Z",
+   "spread": [
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": -7.5,
+     "bets_a": 61,
+     "bets_b": 39,
+     "money_a": 27,
+     "money_b": 73
+    }
+   ]
+  },
+  "Oregon State@Fresno State": {
+   "kickoff_utc": "2026-11-29T03:00:00Z",
+   "spread": [
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 1.5,
+     "bets_a": 52,
+     "bets_b": 48,
+     "money_a": 53,
+     "money_b": 47
+    }
+   ]
+  },
+  "Sacramento State@Hawai'i": {
+   "kickoff_utc": "2026-11-29T04:00:00Z",
+   "spread": [
+    {
+     "at": "2026-11-28T21:29+00:00",
+     "line": 13.5,
+     "bets_a": 45,
+     "bets_b": 55,
+     "money_a": 36,
+     "money_b": 64
     }
    ]
   }
