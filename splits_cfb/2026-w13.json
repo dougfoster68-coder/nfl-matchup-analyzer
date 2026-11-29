@@ -1646,6 +1646,14 @@
      "bets_b": 48,
      "money_a": 53,
      "money_b": 47
+    },
+    {
+     "at": "2026-11-29T02:31+00:00",
+     "line": 1.5,
+     "bets_a": 60,
+     "bets_b": 40,
+     "money_a": 67,
+     "money_b": 33
     }
    ]
   },
@@ -1659,6 +1667,79 @@
      "bets_b": 55,
      "money_a": 36,
      "money_b": 64
+    },
+    {
+     "at": "2026-11-29T02:31+00:00",
+     "line": 13.5,
+     "bets_a": 37,
+     "bets_b": 63,
+     "money_a": 25,
+     "money_b": 75
+    }
+   ]
+  },
+  "Troy@Arkansas State": {
+   "kickoff_utc": "2026-11-28T20:00:00Z",
+   "spread": [
+    {
+     "at": "backfill",
+     "line": 3.5,
+     "bets_a": 40,
+     "bets_b": 60,
+     "money_a": 46,
+     "money_b": 54
+    }
+   ]
+  },
+  "UTEP@Northern Illinois": {
+   "kickoff_utc": "2026-11-28T20:30:00Z",
+   "spread": [
+    {
+     "at": "backfill",
+     "line": 5.5,
+     "bets_a": 37,
+     "bets_b": 63,
+     "money_a": 32,
+     "money_b": 68
+    }
+   ]
+  },
+  "Massachusetts@Bowling Green": {
+   "kickoff_utc": "2026-11-28T20:30:00Z",
+   "spread": [
+    {
+     "at": "backfill",
+     "line": 4.0,
+     "bets_a": 61,
+     "bets_b": 39,
+     "money_a": 72,
+     "money_b": 28
+    }
+   ]
+  },
+  "Jacksonville State@Delaware": {
+   "kickoff_utc": "2026-11-28T20:30:00Z",
+   "spread": [
+    {
+     "at": "backfill",
+     "line": 3.0,
+     "bets_a": 61,
+     "bets_b": 39,
+     "money_a": 48,
+     "money_b": 52
+    }
+   ]
+  },
+  "Michigan State@Rutgers": {
+   "kickoff_utc": "2026-11-28T21:15:00Z",
+   "spread": [
+    {
+     "at": "backfill",
+     "line": -2.5,
+     "bets_a": 63,
+     "bets_b": 37,
+     "money_a": 69,
+     "money_b": 31
     }
    ]
   }
