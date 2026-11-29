@@ -18433,6 +18433,389 @@
       "season": 2026,
       "week": 12,
       "odds": 1228
+    },
+    {
+      "kind": "straight",
+      "stake": 80,
+      "legs": [
+        {
+          "player": "Rhamondre Stevenson",
+          "player_id": "00-0036875",
+          "team": "NE",
+          "opp": "LAC",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 51.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.8
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-1",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 40,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "LAC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 31.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.7
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-2",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "LAC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -200,
+          "grade": "A",
+          "score": 7.7,
+          "alt": "25+"
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-3",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -200,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "LAC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": 175,
+          "grade": "A",
+          "score": 7.7,
+          "alt": "40+"
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-4",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": 175,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 50,
+      "legs": [
+        {
+          "player": "Christian McCaffrey",
+          "player_id": "00-0033280",
+          "team": "SF",
+          "opp": "SEA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 52.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "SEA@SF",
+      "id": "2026-w12-1795979047-5",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Tre Harris",
+          "player_id": "00-0040727",
+          "team": "LAC",
+          "opp": "NE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 25.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-6",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Tre Harris",
+          "player_id": "00-0040727",
+          "team": "LAC",
+          "opp": "NE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -160,
+          "grade": "B",
+          "score": 6.5,
+          "alt": "20+"
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-7",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -160,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Tre Harris",
+          "player_id": "00-0040727",
+          "team": "LAC",
+          "opp": "NE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": 115,
+          "grade": "B",
+          "score": 6.5,
+          "alt": "30+"
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-8",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": 115,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "LAC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 26.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-9",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "LAC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -215,
+          "grade": "B",
+          "score": 6.3,
+          "alt": "20+"
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-10",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -215,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "LAC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": 305,
+          "grade": "B",
+          "score": 6.3,
+          "alt": "40+"
+        }
+      ],
+      "game": "NE@LAC",
+      "id": "2026-w12-1795979047-11",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": 305,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Treylon Burks",
+          "player_id": "00-0037742",
+          "team": "WAS",
+          "opp": "ARI",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 25.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "WAS@ARI",
+      "id": "2026-w12-1795979047-12",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Treylon Burks",
+          "player_id": "00-0037742",
+          "team": "WAS",
+          "opp": "ARI",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -165,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "20+"
+        }
+      ],
+      "game": "WAS@ARI",
+      "id": "2026-w12-1795979047-13",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -165,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Treylon Burks",
+          "player_id": "00-0037742",
+          "team": "WAS",
+          "opp": "ARI",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": 120,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "30+"
+        }
+      ],
+      "game": "WAS@ARI",
+      "id": "2026-w12-1795979047-14",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": 120,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 45,
+      "legs": [
+        {
+          "player": "Jacory Croskey-Merritt",
+          "player_id": "00-0040242",
+          "team": "WAS",
+          "opp": "ARI",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 55.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.0
+        }
+      ],
+      "game": "WAS@ARI",
+      "id": "2026-w12-1795979047-15",
+      "placed_at": "2026-11-29T14:04:07.804794-05:00",
+      "season": 2026,
+      "week": 12,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
