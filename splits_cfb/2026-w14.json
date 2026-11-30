@@ -1,0 +1,59 @@
+{
+ "season": 2026,
+ "week": 14,
+ "source": "https://www.scoresandodds.com/ncaaf/consensus-picks",
+ "games": {
+  "Texas Tech@Utah": {
+   "kickoff_utc": "2026-12-05T01:00:00Z",
+   "spread": [
+    {
+     "at": "2026-11-30T23:24+00:00",
+     "line": 2.5,
+     "bets_a": 24,
+     "bets_b": 76,
+     "money_a": 12,
+     "money_b": 88
+    }
+   ]
+  },
+  "Wake Forest@Miami": {
+   "kickoff_utc": "2026-12-05T17:00:00Z",
+   "spread": [
+    {
+     "at": "2026-11-30T23:24+00:00",
+     "line": 3.5,
+     "bets_a": 39,
+     "bets_b": 61,
+     "money_a": 31,
+     "money_b": 69
+    }
+   ]
+  },
+  "Texas@Georgia": {
+   "kickoff_utc": "2026-12-05T21:00:00Z",
+   "spread": [
+    {
+     "at": "2026-11-30T23:24+00:00",
+     "line": 9.5,
+     "bets_a": 40,
+     "bets_b": 60,
+     "money_a": 18,
+     "money_b": 82
+    }
+   ]
+  },
+  "Indiana@UCLA": {
+   "kickoff_utc": "2026-12-06T01:00:00Z",
+   "spread": [
+    {
+     "at": "2026-11-30T23:24+00:00",
+     "line": -14.0,
+     "bets_a": 58,
+     "bets_b": 42,
+     "money_a": 89,
+     "money_b": 11
+    }
+   ]
+  }
+ }
+}
