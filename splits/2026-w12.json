@@ -3259,6 +3259,14 @@
      "bets_b": 81,
      "money_a": 41,
      "money_b": 59
+    },
+    {
+     "at": "2026-11-30T01:18+00:00",
+     "line": null,
+     "bets_a": 21,
+     "bets_b": 79,
+     "money_a": 61,
+     "money_b": 39
     }
    ],
    "total": [
@@ -3397,6 +3405,14 @@
      "bets_b": 23,
      "money_a": 71,
      "money_b": 29
+    },
+    {
+     "at": "2026-11-30T01:18+00:00",
+     "line": 37.5,
+     "bets_a": 78,
+     "bets_b": 22,
+     "money_a": 74,
+     "money_b": 26
     }
    ],
    "spread": [
@@ -3487,6 +3503,14 @@
      "bets_b": 32,
      "money_a": 72,
      "money_b": 28
+    },
+    {
+     "at": "2026-11-30T01:18+00:00",
+     "line": 6.5,
+     "bets_a": 69,
+     "bets_b": 31,
+     "money_a": 64,
+     "money_b": 36
     }
    ]
   },
@@ -3612,6 +3636,14 @@
      "bets_b": 68,
      "money_a": 43,
      "money_b": 57
+    },
+    {
+     "at": "2026-11-30T01:18+00:00",
+     "line": null,
+     "bets_a": 32,
+     "bets_b": 68,
+     "money_a": 41,
+     "money_b": 59
     }
    ],
    "total": [
@@ -3800,6 +3832,14 @@
      "bets_b": 38,
      "money_a": 58,
      "money_b": 42
+    },
+    {
+     "at": "2026-11-30T01:18+00:00",
+     "line": 3.0,
+     "bets_a": 62,
+     "bets_b": 38,
+     "money_a": 60,
+     "money_b": 40
     }
    ]
   }
