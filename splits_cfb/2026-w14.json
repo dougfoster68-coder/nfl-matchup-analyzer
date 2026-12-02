@@ -13,6 +13,14 @@
      "bets_b": 76,
      "money_a": 12,
      "money_b": 88
+    },
+    {
+     "at": "2026-12-02T10:30+00:00",
+     "line": 2.5,
+     "bets_a": 23,
+     "bets_b": 77,
+     "money_a": 10,
+     "money_b": 90
     }
    ]
   },
@@ -34,6 +42,14 @@
      "bets_b": 63,
      "money_a": 18,
      "money_b": 82
+    },
+    {
+     "at": "2026-12-02T10:30+00:00",
+     "line": 3.5,
+     "bets_a": 42,
+     "bets_b": 58,
+     "money_a": 19,
+     "money_b": 81
     }
    ]
   },
@@ -47,6 +63,14 @@
      "bets_b": 60,
      "money_a": 18,
      "money_b": 82
+    },
+    {
+     "at": "2026-12-02T10:30+00:00",
+     "line": 9.5,
+     "bets_a": 40,
+     "bets_b": 60,
+     "money_a": 15,
+     "money_b": 85
     }
    ]
   },
@@ -60,6 +84,58 @@
      "bets_b": 42,
      "money_a": 89,
      "money_b": 11
+    }
+   ]
+  },
+  "Louisiana Tech@Georgia Southern": {
+   "kickoff_utc": "2026-12-05T00:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-02T10:30+00:00",
+     "line": 2.5,
+     "bets_a": 41,
+     "bets_b": 59,
+     "money_a": 34,
+     "money_b": 66
+    }
+   ]
+  },
+  "North Dakota State@New Mexico": {
+   "kickoff_utc": "2026-12-05T02:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-02T10:30+00:00",
+     "line": 7.0,
+     "bets_a": 41,
+     "bets_b": 59,
+     "money_a": 16,
+     "money_b": 84
+    }
+   ]
+  },
+  "Toledo@Buffalo": {
+   "kickoff_utc": "2026-12-05T17:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-02T10:30+00:00",
+     "line": -7.5,
+     "bets_a": 35,
+     "bets_b": 65,
+     "money_a": 51,
+     "money_b": 49
+    }
+   ]
+  },
+  "North Texas@UTSA": {
+   "kickoff_utc": "2026-12-06T01:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-02T10:30+00:00",
+     "line": 7.0,
+     "bets_a": 53,
+     "bets_b": 47,
+     "money_a": 24,
+     "money_b": 76
     }
    ]
   }
