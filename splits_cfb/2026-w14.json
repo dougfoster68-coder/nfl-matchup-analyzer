@@ -21,6 +21,14 @@
      "bets_b": 77,
      "money_a": 10,
      "money_b": 90
+    },
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 2.5,
+     "bets_a": 23,
+     "bets_b": 77,
+     "money_a": 12,
+     "money_b": 88
     }
    ]
   },
@@ -50,6 +58,14 @@
      "bets_b": 58,
      "money_a": 19,
      "money_b": 81
+    },
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 3.0,
+     "bets_a": 45,
+     "bets_b": 55,
+     "money_a": 28,
+     "money_b": 72
     }
    ]
   },
@@ -71,6 +87,14 @@
      "bets_b": 60,
      "money_a": 15,
      "money_b": 85
+    },
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 8.5,
+     "bets_a": 43,
+     "bets_b": 57,
+     "money_a": 17,
+     "money_b": 83
     }
    ]
   },
@@ -97,6 +121,14 @@
      "bets_b": 59,
      "money_a": 34,
      "money_b": 66
+    },
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 3.0,
+     "bets_a": 36,
+     "bets_b": 64,
+     "money_a": 28,
+     "money_b": 72
     }
    ]
   },
@@ -110,6 +142,14 @@
      "bets_b": 59,
      "money_a": 16,
      "money_b": 84
+    },
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 7.0,
+     "bets_a": 53,
+     "bets_b": 47,
+     "money_a": 35,
+     "money_b": 65
     }
    ]
   },
@@ -123,6 +163,14 @@
      "bets_b": 65,
      "money_a": 51,
      "money_b": 49
+    },
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": -7.5,
+     "bets_a": 35,
+     "bets_b": 65,
+     "money_a": 36,
+     "money_b": 64
     }
    ]
   },
@@ -136,6 +184,53 @@
      "bets_b": 47,
      "money_a": 24,
      "money_b": 76
+    },
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 6.5,
+     "bets_a": 58,
+     "bets_b": 42,
+     "money_a": 36,
+     "money_b": 64
+    }
+   ]
+  },
+  "Jacksonville State@Liberty": {
+   "kickoff_utc": "2026-12-04T23:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 13.5,
+     "bets_a": 44,
+     "bets_b": 56,
+     "money_a": 18,
+     "money_b": 82
+    }
+   ]
+  },
+  "San Diego State@Boise State": {
+   "kickoff_utc": "2026-12-05T01:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 17.5,
+     "bets_a": 46,
+     "bets_b": 54,
+     "money_a": 63,
+     "money_b": 37
+    }
+   ]
+  },
+  "UCLA@Indiana": {
+   "kickoff_utc": "2026-12-06T01:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-03T12:50+00:00",
+     "line": 14.0,
+     "bets_a": 40,
+     "bets_b": 60,
+     "money_a": 13,
+     "money_b": 87
     }
    ]
   }
