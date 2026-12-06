@@ -18991,6 +18991,728 @@
       "week": 12,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.1
+        }
+      ],
+      "game": "BUF@NE",
+      "id": "2026-w13-1796587318-1",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -145,
+          "grade": "B",
+          "score": 7.1,
+          "alt": "25+"
+        }
+      ],
+      "game": "BUF@NE",
+      "id": "2026-w13-1796587318-2",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -145,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": 255,
+          "grade": "B",
+          "score": 7.1,
+          "alt": "40+"
+        }
+      ],
+      "game": "BUF@NE",
+      "id": "2026-w13-1796587318-3",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 255,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Rhamondre Stevenson",
+          "player_id": "00-0036875",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 53.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.0
+        }
+      ],
+      "game": "BUF@NE",
+      "id": "2026-w13-1796587318-4",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Pat Bryant",
+          "player_id": "00-0040134",
+          "team": "DEN",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-5",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Pat Bryant",
+          "player_id": "00-0040134",
+          "team": "DEN",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -185,
+          "grade": "B",
+          "score": 6.9,
+          "alt": "20+"
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-6",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -185,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Pat Bryant",
+          "player_id": "00-0040134",
+          "team": "DEN",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": 150,
+          "grade": "B",
+          "score": 6.9,
+          "alt": "30+"
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-7",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 150,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Will Shipley",
+          "player_id": "00-0039746",
+          "team": "PHI",
+          "opp": "ARI",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 6.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        }
+      ],
+      "game": "PHI@ARI",
+      "id": "2026-w13-1796587318-8",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Kevin Coleman Jr.",
+          "player_id": "00-0041529",
+          "team": "MIA",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 12.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-9",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Jonah Coleman",
+          "player_id": "00-0041496",
+          "team": "DEN",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 16.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-10",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Jonah Coleman",
+          "player_id": "00-0041496",
+          "team": "DEN",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 14.5,
+          "odds": -130,
+          "grade": "B",
+          "score": 6.7,
+          "alt": "15+"
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-11",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -130,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Jonah Coleman",
+          "player_id": "00-0041496",
+          "team": "DEN",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": 120,
+          "grade": "B",
+          "score": 6.7,
+          "alt": "20+"
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-12",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 120,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Jordan Mason",
+          "player_id": "00-0037525",
+          "team": "MIN",
+          "opp": "CAR",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "CAR@MIN",
+      "id": "2026-w13-1796587318-13",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Ollie Gordon II",
+          "player_id": "00-0040198",
+          "team": "MIA",
+          "opp": "DEN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 51.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-14",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Ollie Gordon II",
+          "player_id": "00-0040198",
+          "team": "MIA",
+          "opp": "DEN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": -255,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "40+"
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-15",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -255,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Ollie Gordon II",
+          "player_id": "00-0040198",
+          "team": "MIA",
+          "opp": "DEN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 59.5,
+          "odds": 155,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "60+"
+        }
+      ],
+      "game": "MIA@DEN",
+      "id": "2026-w13-1796587318-16",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 155,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Chuba Hubbard",
+          "player_id": "00-0036555",
+          "team": "CAR",
+          "opp": "MIN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 71.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "CAR@MIN",
+      "id": "2026-w13-1796587318-17",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Chuba Hubbard",
+          "player_id": "00-0036555",
+          "team": "CAR",
+          "opp": "MIN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 59.5,
+          "odds": -170,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "60+"
+        }
+      ],
+      "game": "CAR@MIN",
+      "id": "2026-w13-1796587318-18",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -170,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Chuba Hubbard",
+          "player_id": "00-0036555",
+          "team": "CAR",
+          "opp": "MIN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 89.5,
+          "odds": 175,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "90+"
+        }
+      ],
+      "game": "CAR@MIN",
+      "id": "2026-w13-1796587318-19",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 175,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "BUF@NE",
+      "id": "2026-w13-1796587318-20",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -150,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "25+"
+        }
+      ],
+      "game": "BUF@NE",
+      "id": "2026-w13-1796587318-21",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -150,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": 295,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "40+"
+        }
+      ],
+      "game": "BUF@NE",
+      "id": "2026-w13-1796587318-22",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 295,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "David Montgomery",
+          "player_id": "00-0035685",
+          "team": "HOU",
+          "opp": "PIT",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 9.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.3
+        },
+        {
+          "player": "AJ Barner",
+          "player_id": "00-0039793",
+          "team": "SEA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 25.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w13-1796587318-23",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.1
+        },
+        {
+          "player": "Pat Bryant",
+          "player_id": "00-0040134",
+          "team": "DEN",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w13-1796587318-24",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Will Shipley",
+          "player_id": "00-0039746",
+          "team": "PHI",
+          "opp": "ARI",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 6.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        },
+        {
+          "player": "Jordan Mason",
+          "player_id": "00-0037525",
+          "team": "MIN",
+          "opp": "CAR",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w13-1796587318-25",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Mack Hollins",
+          "player_id": "00-0033555",
+          "team": "NE",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.1
+        },
+        {
+          "player": "Jordan Mason",
+          "player_id": "00-0037525",
+          "team": "MIN",
+          "opp": "CAR",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        },
+        {
+          "player": "David Montgomery",
+          "player_id": "00-0035685",
+          "team": "HOU",
+          "opp": "PIT",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 9.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w13-1796587318-26",
+      "placed_at": "2026-12-06T15:01:58.052827-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": 596,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
@@ -23572,7 +24294,8 @@
     "9": 991.71,
     "10": 614.13,
     "11": 611.28,
-    "12": 689.44
+    "12": 689.44,
+    "13": 482.99
   },
   "note": "Bankroll starts in week 1: weeks 1-3 are simulated backtests (flagged backtest); week-4 stakes were rescaled x1.76902 to the week-4 starting bankroll (originals in stake_original).",
   "changes": [
