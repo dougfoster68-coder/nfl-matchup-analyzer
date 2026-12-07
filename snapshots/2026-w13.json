@@ -1096,15 +1096,15 @@
    "player_id": "00-0033077",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 252.5,
-   "pick": "UNDER 252.5",
-   "score": 1.5,
+   "line": 255.5,
+   "pick": "UNDER 255.5",
+   "score": 1.7,
    "grade": "D",
-   "p_over": 0.45,
+   "p_over": 0.43,
    "proj": 241.0,
    "line_hits": "9/12",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0036997|rushing_yards": {
    "game": "DAL@SEA",
@@ -1123,7 +1123,7 @@
    "proj": 45.9,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0039410|receiving_yards": {
    "game": "DAL@SEA",
@@ -1144,7 +1144,7 @@
    "traps": [
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0036358|receiving_yards": {
    "game": "DAL@SEA",
@@ -1163,7 +1163,7 @@
    "proj": 67.5,
    "line_hits": "6/12",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0037247|receiving_yards": {
    "game": "DAL@SEA",
@@ -1184,7 +1184,7 @@
    "traps": [
     "Model likes the under on old usage, but targets rose to 12.3/game"
    ],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0034869|passing_yards": {
    "game": "DAL@SEA",
@@ -1195,15 +1195,15 @@
    "player_id": "00-0034869",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 245.5,
-   "pick": "OVER 245.5",
-   "score": 2.0,
+   "line": 244.5,
+   "pick": "OVER 244.5",
+   "score": 2.1,
    "grade": "D",
-   "p_over": 0.5,
+   "p_over": 0.51,
    "proj": 246.2,
    "line_hits": "3/8",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0039165|rushing_yards": {
    "game": "DAL@SEA",
@@ -1222,7 +1222,7 @@
    "proj": 56.6,
    "line_hits": "1/4",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0041512|rushing_yards": {
    "game": "DAL@SEA",
@@ -1260,7 +1260,7 @@
    "proj": 28.4,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0037545|receiving_yards": {
    "game": "DAL@SEA",
@@ -1279,7 +1279,7 @@
    "proj": 18.5,
    "line_hits": "3/9",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0038543|receiving_yards": {
    "game": "DAL@SEA",
@@ -1298,7 +1298,7 @@
    "proj": 122.8,
    "line_hits": "8/11",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0039793|receiving_yards": {
    "game": "DAL@SEA",
@@ -1317,7 +1317,7 @@
    "proj": 16.4,
    "line_hits": "2/11",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0040890|receiving_yards": {
    "game": "KC@LA",
@@ -3774,7 +3774,7 @@
    "proj": 8.7,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0036997|receiving_yards": {
    "game": "DAL@SEA",
@@ -3793,7 +3793,7 @@
    "proj": 11.3,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0034869|rushing_yards": {
    "game": "DAL@SEA",
@@ -3814,7 +3814,7 @@
    "traps": [
     "Line 6.5 vs 13 L8 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0039165|receiving_yards": {
    "game": "DAL@SEA",
@@ -3835,7 +3835,7 @@
    "traps": [
     "Line 12.5 vs 7 L4 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0041512|receiving_yards": {
    "game": "DAL@SEA",
@@ -5259,7 +5259,7 @@
     "Line 2.5 vs 19 L6 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0038611|receiving_yards": {
    "game": "JAX@CHI",
@@ -5398,7 +5398,7 @@
    "proj": 11.8,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   },
   "00-0038797|rushing_yards": {
    "game": "DAL@SEA",
@@ -5420,7 +5420,7 @@
     "Line 19.5 vs 60 L7 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-06T15:02-05:00"
+   "captured_at": "2026-12-06T20:52-05:00"
   }
  },
  "dogs": {
