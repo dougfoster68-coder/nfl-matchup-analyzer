@@ -1,0 +1,20 @@
+{
+ "season": 2026,
+ "week": 15,
+ "source": "https://www.scoresandodds.com/ncaaf/consensus-picks",
+ "games": {
+  "Navy@Army": {
+   "kickoff_utc": "2026-12-12T20:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-07T10:54+00:00",
+     "line": 1.5,
+     "bets_a": 25,
+     "bets_b": 75,
+     "money_a": 14,
+     "money_b": 86
+    }
+   ]
+  }
+ }
+}
