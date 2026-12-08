@@ -19713,6 +19713,131 @@
       "week": 13,
       "odds": 596,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 70,
+      "legs": [
+        {
+          "player": "AJ Barner",
+          "player_id": "00-0039793",
+          "team": "SEA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 24.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        }
+      ],
+      "game": "DAL@SEA",
+      "id": "2026-w13-1796688959-1",
+      "placed_at": "2026-12-07T19:15:59.715545-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 60,
+      "legs": [
+        {
+          "player": "Zach Charbonnet",
+          "player_id": "00-0039165",
+          "team": "SEA",
+          "opp": "DAL",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 78.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "DAL@SEA",
+      "id": "2026-w13-1796688959-2",
+      "placed_at": "2026-12-07T19:15:59.715545-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Brevyn Spann-Ford",
+          "player_id": "00-0039530",
+          "team": "DAL",
+          "opp": "SEA",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 15.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.0
+        }
+      ],
+      "game": "DAL@SEA",
+      "id": "2026-w13-1796688959-3",
+      "placed_at": "2026-12-07T19:15:59.715545-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Jaxon Smith-Njigba",
+          "player_id": "00-0038543",
+          "team": "SEA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 112.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.0
+        }
+      ],
+      "game": "DAL@SEA",
+      "id": "2026-w13-1796688959-4",
+      "placed_at": "2026-12-07T19:15:59.715545-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Cooper Kupp",
+          "player_id": "00-0033908",
+          "team": "SEA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 26.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 4.6
+        }
+      ],
+      "game": "DAL@SEA",
+      "id": "2026-w13-1796688959-5",
+      "placed_at": "2026-12-07T19:15:59.715545-05:00",
+      "season": 2026,
+      "week": 13,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
