@@ -2414,6 +2414,14 @@
      "bets_b": 84,
      "money_a": 39,
      "money_b": 61
+    },
+    {
+     "at": "2026-12-08T00:16+00:00",
+     "line": null,
+     "bets_a": 20,
+     "bets_b": 80,
+     "money_a": 58,
+     "money_b": 42
     }
    ],
    "spread": [
@@ -2512,6 +2520,14 @@
      "bets_b": 36,
      "money_a": 52,
      "money_b": 48
+    },
+    {
+     "at": "2026-12-08T00:16+00:00",
+     "line": 6.0,
+     "bets_a": 64,
+     "bets_b": 36,
+     "money_a": 62,
+     "money_b": 38
     }
    ],
    "total": [
@@ -2610,6 +2626,14 @@
      "bets_b": 26,
      "money_a": 74,
      "money_b": 26
+    },
+    {
+     "at": "2026-12-08T00:16+00:00",
+     "line": 51.5,
+     "bets_a": 70,
+     "bets_b": 30,
+     "money_a": 81,
+     "money_b": 19
     }
    ]
   }
