@@ -5,10 +5,10 @@
   "receiving_yards": 0.85
  },
  "hit_rate_bonus": 0.0,
- "garbage_time_cut": 0.0,
+ "garbage_time_cut": 0.1,
  "games": 18,
  "season": 2026,
- "tuned_through_week": 12,
+ "tuned_through_week": 13,
  "history": [
   {
    "through_week": 7,
@@ -269,6 +269,52 @@
    },
    "ytd_hindsight": 237.88,
    "ytd_walkforward": 163.86
+  },
+  {
+   "through_week": 13,
+   "updated": "2026-12-08T20:13-05:00",
+   "params": {
+    "proj_scale": {
+     "passing_yards": 1.05,
+     "rushing_yards": 0.8,
+     "receiving_yards": 0.85
+    },
+    "hit_rate_bonus": 0.0,
+    "garbage_time_cut": 0.1,
+    "games": 18
+   },
+   "switched": true,
+   "candidate": {
+    "proj_scale": {
+     "passing_yards": 1.05,
+     "rushing_yards": 0.8,
+     "receiving_yards": 0.85
+    },
+    "hit_rate_bonus": 0.0,
+    "garbage_time_cut": 0.1,
+    "games": 18
+   },
+   "holdout_weeks": [
+    11,
+    12,
+    13
+   ],
+   "holdout_current": {
+    "2": 0.524390243902439,
+    "3": 0.49193548387096775,
+    "5": 0.5049019607843137,
+    "10": 0.5024154589371981,
+    "avg": 0.5059107868737296
+   },
+   "holdout_candidate": {
+    "2": 0.5365853658536586,
+    "3": 0.5,
+    "5": 0.5098039215686274,
+    "10": 0.5024154589371981,
+    "avg": 0.512201186589871
+   },
+   "ytd_hindsight": 211.59,
+   "ytd_walkforward": 171.64
   }
  ]
 }
