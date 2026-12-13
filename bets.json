@@ -19838,6 +19838,1126 @@
       "week": 13,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 35,
+      "legs": [
+        {
+          "player": "Jared Goff",
+          "player_id": "00-0033106",
+          "team": "DET",
+          "opp": "TEN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 1.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.1
+        }
+      ],
+      "game": "TEN@DET",
+      "id": "2026-w14-1797178968-1",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 30,
+      "legs": [
+        {
+          "player": "Kyle Monangai",
+          "player_id": "00-0040236",
+          "team": "CHI",
+          "opp": "MIA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 82.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        }
+      ],
+      "game": "CHI@MIA",
+      "id": "2026-w14-1797178968-2",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Jacory Croskey-Merritt",
+          "player_id": "00-0040242",
+          "team": "WAS",
+          "opp": "HOU",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 47.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        }
+      ],
+      "game": "HOU@WAS",
+      "id": "2026-w14-1797178968-3",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Marlin Klein",
+          "player_id": "00-0041472",
+          "team": "HOU",
+          "opp": "WAS",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 12.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "HOU@WAS",
+      "id": "2026-w14-1797178968-4",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Marlin Klein",
+          "player_id": "00-0041472",
+          "team": "HOU",
+          "opp": "WAS",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 9.5,
+          "odds": -240,
+          "grade": "B",
+          "score": 6.7,
+          "alt": "10+"
+        }
+      ],
+      "game": "HOU@WAS",
+      "id": "2026-w14-1797178968-5",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -240,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Marlin Klein",
+          "player_id": "00-0041472",
+          "team": "HOU",
+          "opp": "WAS",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 14.5,
+          "odds": 150,
+          "grade": "B",
+          "score": 6.7,
+          "alt": "15+"
+        }
+      ],
+      "game": "HOU@WAS",
+      "id": "2026-w14-1797178968-6",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 150,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Mitchell Evans",
+          "player_id": "00-0040187",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 12.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "NO@CAR",
+      "id": "2026-w14-1797178968-7",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mitchell Evans",
+          "player_id": "00-0040187",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 9.5,
+          "odds": -160,
+          "grade": "B",
+          "score": 6.6,
+          "alt": "10+"
+        }
+      ],
+      "game": "NO@CAR",
+      "id": "2026-w14-1797178968-8",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -160,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mitchell Evans",
+          "player_id": "00-0040187",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 14.5,
+          "odds": 115,
+          "grade": "B",
+          "score": 6.6,
+          "alt": "15+"
+        }
+      ],
+      "game": "NO@CAR",
+      "id": "2026-w14-1797178968-9",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 115,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 247.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        }
+      ],
+      "game": "NO@CAR",
+      "id": "2026-w14-1797178968-10",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 219.5,
+          "odds": -190,
+          "grade": "B",
+          "score": 6.5,
+          "alt": "220+"
+        }
+      ],
+      "game": "NO@CAR",
+      "id": "2026-w14-1797178968-11",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -190,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 289.5,
+          "odds": 205,
+          "grade": "B",
+          "score": 6.5,
+          "alt": "290+"
+        }
+      ],
+      "game": "NO@CAR",
+      "id": "2026-w14-1797178968-12",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 205,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Woody Marks",
+          "player_id": "00-0040583",
+          "team": "HOU",
+          "opp": "WAS",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 46.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        }
+      ],
+      "game": "HOU@WAS",
+      "id": "2026-w14-1797178968-13",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Bucky Irving",
+          "player_id": "00-0039361",
+          "team": "TB",
+          "opp": "BAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 20.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.4
+        }
+      ],
+      "game": "TB@BAL",
+      "id": "2026-w14-1797178968-14",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Drake London",
+          "player_id": "00-0037238",
+          "team": "ATL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "ATL@CLE",
+      "id": "2026-w14-1797178968-15",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Drake London",
+          "player_id": "00-0037238",
+          "team": "ATL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 49.5,
+          "odds": -150,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "50+"
+        }
+      ],
+      "game": "ATL@CLE",
+      "id": "2026-w14-1797178968-16",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -150,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Drake London",
+          "player_id": "00-0037238",
+          "team": "ATL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 69.5,
+          "odds": 145,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "70+"
+        }
+      ],
+      "game": "ATL@CLE",
+      "id": "2026-w14-1797178968-17",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 145,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "DEN@NYJ",
+      "id": "2026-w14-1797178968-18",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -165,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "20+"
+        }
+      ],
+      "game": "DEN@NYJ",
+      "id": "2026-w14-1797178968-19",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -165,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": 135,
+          "grade": "B",
+          "score": 6.2,
+          "alt": "30+"
+        }
+      ],
+      "game": "DEN@NYJ",
+      "id": "2026-w14-1797178968-20",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 135,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Stefon Diggs",
+          "player_id": "00-0031588",
+          "team": "WAS",
+          "opp": "HOU",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 52.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "HOU@WAS",
+      "id": "2026-w14-1797178968-21",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Noah Gray",
+          "player_id": "00-0036637",
+          "team": "KC",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 15.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "KC@CIN",
+      "id": "2026-w14-1797178968-22",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Noah Gray",
+          "player_id": "00-0036637",
+          "team": "KC",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 9.5,
+          "odds": -220,
+          "grade": "B",
+          "score": 6.1,
+          "alt": "10+"
+        }
+      ],
+      "game": "KC@CIN",
+      "id": "2026-w14-1797178968-23",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -220,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Noah Gray",
+          "player_id": "00-0036637",
+          "team": "KC",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": 140,
+          "grade": "B",
+          "score": 6.1,
+          "alt": "20+"
+        }
+      ],
+      "game": "KC@CIN",
+      "id": "2026-w14-1797178968-24",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 140,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Caleb Williams",
+          "player_id": "00-0039918",
+          "team": "CHI",
+          "opp": "MIA",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 227.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "CHI@MIA",
+      "id": "2026-w14-1797178968-25",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Caleb Williams",
+          "player_id": "00-0039918",
+          "team": "CHI",
+          "opp": "MIA",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 199.5,
+          "odds": -200,
+          "grade": "B",
+          "score": 6.1,
+          "alt": "200+"
+        }
+      ],
+      "game": "CHI@MIA",
+      "id": "2026-w14-1797178968-26",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -200,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Caleb Williams",
+          "player_id": "00-0039918",
+          "team": "CHI",
+          "opp": "MIA",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 269.5,
+          "odds": 220,
+          "grade": "B",
+          "score": 6.1,
+          "alt": "270+"
+        }
+      ],
+      "game": "CHI@MIA",
+      "id": "2026-w14-1797178968-27",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 220,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Mason Taylor",
+          "player_id": "00-0040736",
+          "team": "NYJ",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "DEN@NYJ",
+      "id": "2026-w14-1797178968-28",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mason Taylor",
+          "player_id": "00-0040736",
+          "team": "NYJ",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 14.5,
+          "odds": -175,
+          "grade": "B",
+          "score": 6.1,
+          "alt": "15+"
+        }
+      ],
+      "game": "DEN@NYJ",
+      "id": "2026-w14-1797178968-29",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": -175,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mason Taylor",
+          "player_id": "00-0040736",
+          "team": "NYJ",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": 145,
+          "grade": "B",
+          "score": 6.1,
+          "alt": "25+"
+        }
+      ],
+      "game": "DEN@NYJ",
+      "id": "2026-w14-1797178968-30",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 145,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Jacory Croskey-Merritt",
+          "player_id": "00-0040242",
+          "team": "WAS",
+          "opp": "HOU",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 47.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        },
+        {
+          "player": "Mitchell Evans",
+          "player_id": "00-0040187",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 12.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w14-1797178968-31",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bucky Irving",
+          "player_id": "00-0039361",
+          "team": "TB",
+          "opp": "BAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 20.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.4
+        },
+        {
+          "player": "Drake London",
+          "player_id": "00-0037238",
+          "team": "ATL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w14-1797178968-32",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Jared Goff",
+          "player_id": "00-0033106",
+          "team": "DET",
+          "opp": "TEN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 1.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.1
+        },
+        {
+          "player": "Sam Darnold",
+          "player_id": "00-0034869",
+          "team": "SEA",
+          "opp": "NYG",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.2
+        },
+        {
+          "player": "Bucky Irving",
+          "player_id": "00-0039361",
+          "team": "TB",
+          "opp": "BAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 20.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.4
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w14-1797178968-33",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Kyle Monangai",
+          "player_id": "00-0040236",
+          "team": "CHI",
+          "opp": "MIA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 82.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        },
+        {
+          "player": "Jacory Croskey-Merritt",
+          "player_id": "00-0040242",
+          "team": "WAS",
+          "opp": "HOU",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 47.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        },
+        {
+          "player": "Drake London",
+          "player_id": "00-0037238",
+          "team": "ATL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w14-1797178968-34",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Christian McCaffrey",
+          "player_id": "00-0033280",
+          "team": "SF",
+          "opp": "LA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 55.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        },
+        {
+          "player": "Mitchell Evans",
+          "player_id": "00-0040187",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 12.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        },
+        {
+          "player": "Jared Goff",
+          "player_id": "00-0033106",
+          "team": "DET",
+          "opp": "TEN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 1.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.1
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w14-1797178968-35",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Jared Goff",
+          "player_id": "00-0033106",
+          "team": "DET",
+          "opp": "TEN",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 1.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.1
+        },
+        {
+          "player": "Christian McCaffrey",
+          "player_id": "00-0033280",
+          "team": "SF",
+          "opp": "LA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 55.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        },
+        {
+          "player": "Jacory Croskey-Merritt",
+          "player_id": "00-0040242",
+          "team": "WAS",
+          "opp": "HOU",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 47.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        },
+        {
+          "player": "Bucky Irving",
+          "player_id": "00-0039361",
+          "team": "TB",
+          "opp": "BAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 20.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.4
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w14-1797178968-36",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 1228,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Kyle Monangai",
+          "player_id": "00-0040236",
+          "team": "CHI",
+          "opp": "MIA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 82.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        },
+        {
+          "player": "Sam Darnold",
+          "player_id": "00-0034869",
+          "team": "SEA",
+          "opp": "NYG",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.2
+        },
+        {
+          "player": "Mitchell Evans",
+          "player_id": "00-0040187",
+          "team": "CAR",
+          "opp": "NO",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 12.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        },
+        {
+          "player": "Drake London",
+          "player_id": "00-0037238",
+          "team": "ATL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.2
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w14-1797178968-37",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "odds": 1228,
+      "note": "Claude weekly pick"
+    },
+    {
+      "id": "2026-w14-IND@PHI-nobet",
+      "placed_at": "2026-12-13T11:22:48.289578-05:00",
+      "season": 2026,
+      "week": 14,
+      "game": "IND@PHI",
+      "kind": "none",
+      "stake": 0,
+      "legs": [],
+      "note": "No top plays in this game this week \u2014 passed."
     }
   ],
   "superseded": [
@@ -24420,7 +25540,8 @@
     "10": 614.13,
     "11": 611.28,
     "12": 689.44,
-    "13": 482.99
+    "13": 482.99,
+    "14": 371.71
   },
   "note": "Bankroll starts in week 1: weeks 1-3 are simulated backtests (flagged backtest); week-4 stakes were rescaled x1.76902 to the week-4 starting bankroll (originals in stake_original).",
   "changes": [
