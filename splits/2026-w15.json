@@ -1,0 +1,465 @@
+{
+ "season": 2026,
+ "week": 15,
+ "source": "https://www.scoresandodds.com/nfl/consensus-picks",
+ "games": {
+  "SF@LAC": {
+   "kickoff_utc": "2026-12-18T01:15:00Z",
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": -10.5,
+     "bets_a": 82,
+     "bets_b": 18,
+     "money_a": 90,
+     "money_b": 10
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 50.5,
+     "bets_a": 69,
+     "bets_b": 31,
+     "money_a": 79,
+     "money_b": 21
+    }
+   ]
+  },
+  "SEA@PHI": {
+   "kickoff_utc": "2026-12-19T22:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": -11.5,
+     "bets_a": 81,
+     "bets_b": 19,
+     "money_a": 89,
+     "money_b": 11
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 39.5,
+     "bets_a": 73,
+     "bets_b": 27,
+     "money_a": 80,
+     "money_b": 20
+    }
+   ]
+  },
+  "CHI@BUF": {
+   "kickoff_utc": "2026-12-20T01:20:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 34,
+     "bets_b": 66,
+     "money_a": 48,
+     "money_b": 52
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 2.5,
+     "bets_a": 60,
+     "bets_b": 40,
+     "money_a": 53,
+     "money_b": 47
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 56.5,
+     "bets_a": 57,
+     "bets_b": 43,
+     "money_a": 73,
+     "money_b": 27
+    }
+   ]
+  },
+  "ATL@WAS": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 5.5,
+     "bets_a": 30,
+     "bets_b": 70,
+     "money_a": 41,
+     "money_b": 59
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 41.5,
+     "bets_a": 69,
+     "bets_b": 31,
+     "money_a": 73,
+     "money_b": 27
+    }
+   ]
+  },
+  "MIA@GB": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 13.5,
+     "bets_a": 20,
+     "bets_b": 80,
+     "money_a": 23,
+     "money_b": 77
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 42.5,
+     "bets_a": 80,
+     "bets_b": 20,
+     "money_a": 77,
+     "money_b": 23
+    }
+   ]
+  },
+  "CIN@CAR": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 89,
+     "bets_b": 11,
+     "money_a": 89,
+     "money_b": 11
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": -3.5,
+     "bets_a": 54,
+     "bets_b": 46,
+     "money_a": 46,
+     "money_b": 54
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 55.5,
+     "bets_a": 58,
+     "bets_b": 42,
+     "money_a": 63,
+     "money_b": 37
+    }
+   ]
+  },
+  "CLE@NYG": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 42,
+     "bets_b": 58,
+     "money_a": 76,
+     "money_b": 24
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 3.0,
+     "bets_a": 66,
+     "bets_b": 34,
+     "money_a": 63,
+     "money_b": 37
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 40.5,
+     "bets_a": 81,
+     "bets_b": 19,
+     "money_a": 80,
+     "money_b": 20
+    }
+   ]
+  },
+  "JAX@HOU": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 75,
+     "bets_b": 25,
+     "money_a": 85,
+     "money_b": 15
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 3.5,
+     "bets_a": 76,
+     "bets_b": 24,
+     "money_a": 85,
+     "money_b": 15
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 42.5,
+     "bets_a": 63,
+     "bets_b": 37,
+     "money_a": 38,
+     "money_b": 62
+    }
+   ]
+  },
+  "IND@TEN": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 52,
+     "bets_b": 48,
+     "money_a": 63,
+     "money_b": 37
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 1.5,
+     "bets_a": 53,
+     "bets_b": 47,
+     "money_a": 71,
+     "money_b": 29
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 48.5,
+     "bets_a": 69,
+     "bets_b": 31,
+     "money_a": 78,
+     "money_b": 22
+    }
+   ]
+  },
+  "NO@TB": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 6.5,
+     "bets_a": 39,
+     "bets_b": 61,
+     "money_a": 46,
+     "money_b": 54
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 42.5,
+     "bets_a": 76,
+     "bets_b": 24,
+     "money_a": 78,
+     "money_b": 22
+    }
+   ]
+  },
+  "BAL@PIT": {
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 21,
+     "bets_b": 79,
+     "money_a": 34,
+     "money_b": 66
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 2.5,
+     "bets_a": 44,
+     "bets_b": 56,
+     "money_a": 31,
+     "money_b": 69
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 38.5,
+     "bets_a": 72,
+     "bets_b": 28,
+     "money_a": 68,
+     "money_b": 32
+    }
+   ]
+  },
+  "NYJ@ARI": {
+   "kickoff_utc": "2026-12-20T21:05:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 80,
+     "bets_b": 20,
+     "money_a": 80,
+     "money_b": 20
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": -3.5,
+     "bets_a": 47,
+     "bets_b": 53,
+     "money_a": 40,
+     "money_b": 60
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 43.5,
+     "bets_a": 73,
+     "bets_b": 27,
+     "money_a": 73,
+     "money_b": 27
+    }
+   ]
+  },
+  "DAL@LA": {
+   "kickoff_utc": "2026-12-20T21:25:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 12,
+     "bets_b": 88,
+     "money_a": 10,
+     "money_b": 90
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 3.5,
+     "bets_a": 53,
+     "bets_b": 47,
+     "money_a": 38,
+     "money_b": 62
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 51.5,
+     "bets_a": 63,
+     "bets_b": 37,
+     "money_a": 71,
+     "money_b": 29
+    }
+   ]
+  },
+  "DEN@LV": {
+   "kickoff_utc": "2026-12-20T21:25:00Z",
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": -6.5,
+     "bets_a": 62,
+     "bets_b": 38,
+     "money_a": 68,
+     "money_b": 32
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 44.5,
+     "bets_a": 71,
+     "bets_b": 29,
+     "money_a": 73,
+     "money_b": 27
+    }
+   ]
+  },
+  "DET@MIN": {
+   "kickoff_utc": "2026-12-21T01:20:00Z",
+   "moneyline": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": null,
+     "bets_a": 38,
+     "bets_b": 62,
+     "money_a": 67,
+     "money_b": 33
+    }
+   ],
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 4.5,
+     "bets_a": 74,
+     "bets_b": 26,
+     "money_a": 77,
+     "money_b": 23
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 45.5,
+     "bets_a": 62,
+     "bets_b": 38,
+     "money_a": 47,
+     "money_b": 53
+    }
+   ]
+  },
+  "NE@KC": {
+   "kickoff_utc": "2026-12-22T01:15:00Z",
+   "spread": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 10.5,
+     "bets_a": 49,
+     "bets_b": 51,
+     "money_a": 48,
+     "money_b": 52
+    }
+   ],
+   "total": [
+    {
+     "at": "2026-12-15T22:12+00:00",
+     "line": 38.5,
+     "bets_a": 81,
+     "bets_b": 19,
+     "money_a": 70,
+     "money_b": 30
+    }
+   ]
+  }
+ }
+}
