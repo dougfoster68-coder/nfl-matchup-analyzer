@@ -20958,6 +20958,448 @@
       "stake": 0,
       "legs": [],
       "note": "No top plays in this game this week \u2014 passed."
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "SF",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 65.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "SF@LAC",
+      "id": "2026-w15-1797547715-1",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Tyler Higbee",
+          "player_id": "00-0033110",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        },
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-2",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mason Rudolph",
+          "player_id": "00-0034771",
+          "team": "PIT",
+          "opp": "BAL",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 5.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        },
+        {
+          "player": "Patrick Mahomes",
+          "player_id": "00-0033873",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 226.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-3",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Spencer Rattler",
+          "player_id": "00-0039376",
+          "team": "NO",
+          "opp": "TB",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        },
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "SF",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 65.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-4",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Chig Okonkwo",
+          "player_id": "00-0037809",
+          "team": "WAS",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 38.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        },
+        {
+          "player": "Daniel Bellinger",
+          "player_id": "00-0038115",
+          "team": "TEN",
+          "opp": "IND",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 10.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-5",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Tyler Higbee",
+          "player_id": "00-0033110",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        },
+        {
+          "player": "Patrick Mahomes",
+          "player_id": "00-0033873",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 226.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        },
+        {
+          "player": "Chig Okonkwo",
+          "player_id": "00-0037809",
+          "team": "WAS",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 38.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-6",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        },
+        {
+          "player": "Spencer Rattler",
+          "player_id": "00-0039376",
+          "team": "NO",
+          "opp": "TB",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        },
+        {
+          "player": "Daniel Bellinger",
+          "player_id": "00-0038115",
+          "team": "TEN",
+          "opp": "IND",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 10.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-7",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Mason Rudolph",
+          "player_id": "00-0034771",
+          "team": "PIT",
+          "opp": "BAL",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 5.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        },
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "SF",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 65.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        },
+        {
+          "player": "Tyler Higbee",
+          "player_id": "00-0033110",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-8",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Tyler Higbee",
+          "player_id": "00-0033110",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        },
+        {
+          "player": "Mason Rudolph",
+          "player_id": "00-0034771",
+          "team": "PIT",
+          "opp": "BAL",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 5.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        },
+        {
+          "player": "Spencer Rattler",
+          "player_id": "00-0039376",
+          "team": "NO",
+          "opp": "TB",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        },
+        {
+          "player": "Chig Okonkwo",
+          "player_id": "00-0037809",
+          "team": "WAS",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 38.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-9",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 1228,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        },
+        {
+          "player": "Patrick Mahomes",
+          "player_id": "00-0033873",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 226.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        },
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "SF",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 65.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        },
+        {
+          "player": "Daniel Bellinger",
+          "player_id": "00-0038115",
+          "team": "TEN",
+          "opp": "IND",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 10.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-10",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 1228,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
@@ -25541,7 +25983,8 @@
     "11": 611.28,
     "12": 689.44,
     "13": 482.99,
-    "14": 371.71
+    "14": 371.71,
+    "15": 480.51
   },
   "note": "Bankroll starts in week 1: weeks 1-3 are simulated backtests (flagged backtest); week-4 stakes were rescaled x1.76902 to the week-4 starting bankroll (originals in stake_original).",
   "changes": [
