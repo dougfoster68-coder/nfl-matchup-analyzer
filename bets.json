@@ -21100,43 +21100,6 @@
       "stake": 5,
       "legs": [
         {
-          "player": "Chig Okonkwo",
-          "player_id": "00-0037809",
-          "team": "WAS",
-          "opp": "ATL",
-          "stat": "receiving_yards",
-          "side": "under",
-          "line": 38.5,
-          "odds": -110,
-          "grade": "B",
-          "score": 6.3
-        },
-        {
-          "player": "Daniel Bellinger",
-          "player_id": "00-0038115",
-          "team": "TEN",
-          "opp": "IND",
-          "stat": "receiving_yards",
-          "side": "under",
-          "line": 10.5,
-          "odds": -110,
-          "grade": "B",
-          "score": 6.1
-        }
-      ],
-      "game": "multi",
-      "id": "2026-w15-1797547715-5",
-      "placed_at": "2026-12-17T17:48:35.479322-05:00",
-      "season": 2026,
-      "week": 15,
-      "odds": 264,
-      "note": "Claude weekly pick"
-    },
-    {
-      "kind": "parlay",
-      "stake": 5,
-      "legs": [
-        {
           "player": "Tyler Higbee",
           "player_id": "00-0033110",
           "team": "LA",
@@ -21175,55 +21138,6 @@
       ],
       "game": "multi",
       "id": "2026-w15-1797547715-6",
-      "placed_at": "2026-12-17T17:48:35.479322-05:00",
-      "season": 2026,
-      "week": 15,
-      "odds": 596,
-      "note": "Claude weekly pick"
-    },
-    {
-      "kind": "parlay",
-      "stake": 5,
-      "legs": [
-        {
-          "player": "RJ Harvey",
-          "player_id": "00-0040730",
-          "team": "DEN",
-          "opp": "LV",
-          "stat": "rushing_yards",
-          "side": "under",
-          "line": 18.5,
-          "odds": -110,
-          "grade": "A",
-          "score": 7.6
-        },
-        {
-          "player": "Spencer Rattler",
-          "player_id": "00-0039376",
-          "team": "NO",
-          "opp": "TB",
-          "stat": "rushing_yards",
-          "side": "under",
-          "line": 18.5,
-          "odds": -110,
-          "grade": "B",
-          "score": 6.5
-        },
-        {
-          "player": "Daniel Bellinger",
-          "player_id": "00-0038115",
-          "team": "TEN",
-          "opp": "IND",
-          "stat": "receiving_yards",
-          "side": "under",
-          "line": 10.5,
-          "odds": -110,
-          "grade": "B",
-          "score": 6.1
-        }
-      ],
-      "game": "multi",
-      "id": "2026-w15-1797547715-7",
       "placed_at": "2026-12-17T17:48:35.479322-05:00",
       "season": 2026,
       "week": 15,
@@ -25970,6 +25884,96 @@
       "note": "Claude weekly pick",
       "superseded_at": "2026-11-27T00:03:27.669661-05:00",
       "superseded_reason": "late change before kickoff"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Chig Okonkwo",
+          "player_id": "00-0037809",
+          "team": "WAS",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 38.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        },
+        {
+          "player": "Daniel Bellinger",
+          "player_id": "00-0038115",
+          "team": "TEN",
+          "opp": "IND",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 10.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-5",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 264,
+      "note": "Claude weekly pick",
+      "superseded_at": "2026-12-17T20:54:16.569360-05:00",
+      "superseded_reason": "late change before kickoff"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        },
+        {
+          "player": "Spencer Rattler",
+          "player_id": "00-0039376",
+          "team": "NO",
+          "opp": "TB",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        },
+        {
+          "player": "Daniel Bellinger",
+          "player_id": "00-0038115",
+          "team": "TEN",
+          "opp": "IND",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 10.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-7",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 596,
+      "note": "Claude weekly pick",
+      "superseded_at": "2026-12-17T20:54:16.569360-05:00",
+      "superseded_reason": "late change before kickoff"
     }
   ],
   "week_budgets": {
@@ -26646,6 +26650,26 @@
       "stake": 10,
       "from": "Breece Hall OVER 19.5",
       "to": "Jaylen Wright UNDER 10.5",
+      "reason": "plan now focuses on A/B picks (this one is a C)"
+    },
+    {
+      "at": "2026-12-17T20:54-05:00",
+      "week": 15,
+      "game": "parlay leg",
+      "kind": "parlay",
+      "stake": 5,
+      "from": "Daniel Bellinger UNDER 10.5",
+      "to": "parlay cancelled",
+      "reason": "plan now focuses on A/B picks (this one is a C)"
+    },
+    {
+      "at": "2026-12-17T20:54-05:00",
+      "week": 15,
+      "game": "parlay leg",
+      "kind": "parlay",
+      "stake": 5,
+      "from": "Daniel Bellinger UNDER 10.5",
+      "to": "parlay cancelled",
       "reason": "plan now focuses on A/B picks (this one is a C)"
     }
   ]
