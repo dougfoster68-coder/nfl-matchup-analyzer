@@ -21314,6 +21314,83 @@
       "season": 2026,
       "week": 15,
       "odds": 264
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Emanuel Wilson",
+          "player_id": "00-0038797",
+          "team": "SEA",
+          "opp": "PHI",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 38.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        }
+      ],
+      "game": "SEA@PHI",
+      "id": "2026-w15-1797712278-1",
+      "placed_at": "2026-12-19T15:31:18.790171-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Emanuel Wilson",
+          "player_id": "00-0038797",
+          "team": "SEA",
+          "opp": "PHI",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": -180,
+          "grade": "A",
+          "score": 7.9,
+          "alt": "30+"
+        }
+      ],
+      "game": "SEA@PHI",
+      "id": "2026-w15-1797712278-2",
+      "placed_at": "2026-12-19T15:31:18.790171-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -180,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Emanuel Wilson",
+          "player_id": "00-0038797",
+          "team": "SEA",
+          "opp": "PHI",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 49.5,
+          "odds": 165,
+          "grade": "A",
+          "score": 7.9,
+          "alt": "50+"
+        }
+      ],
+      "game": "SEA@PHI",
+      "id": "2026-w15-1797712278-3",
+      "placed_at": "2026-12-19T15:31:18.790171-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 165,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
