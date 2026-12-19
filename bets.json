@@ -21391,6 +21391,31 @@
       "week": 15,
       "odds": 165,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Luther Burden III",
+          "player_id": "00-0040735",
+          "team": "CHI",
+          "opp": "BUF",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 61.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "CHI@BUF",
+      "id": "2026-w15-1797723120-1",
+      "placed_at": "2026-12-19T18:32:00.646382-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
