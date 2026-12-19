@@ -20989,43 +20989,6 @@
       "stake": 5,
       "legs": [
         {
-          "player": "Tyler Higbee",
-          "player_id": "00-0033110",
-          "team": "LA",
-          "opp": "DAL",
-          "stat": "receiving_yards",
-          "side": "under",
-          "line": 37.5,
-          "odds": -110,
-          "grade": "A",
-          "score": 7.9
-        },
-        {
-          "player": "RJ Harvey",
-          "player_id": "00-0040730",
-          "team": "DEN",
-          "opp": "LV",
-          "stat": "rushing_yards",
-          "side": "under",
-          "line": 18.5,
-          "odds": -110,
-          "grade": "A",
-          "score": 7.6
-        }
-      ],
-      "game": "multi",
-      "id": "2026-w15-1797547715-2",
-      "placed_at": "2026-12-17T17:48:35.479322-05:00",
-      "season": 2026,
-      "week": 15,
-      "odds": 264,
-      "note": "Claude weekly pick"
-    },
-    {
-      "kind": "parlay",
-      "stake": 5,
-      "legs": [
-        {
           "player": "Mason Rudolph",
           "player_id": "00-0034771",
           "team": "PIT",
@@ -21314,6 +21277,43 @@
       "week": 15,
       "odds": 1228,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Tyler Higbee",
+          "player_id": "00-0033110",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        },
+        {
+          "player": "Ashton Jeanty",
+          "player_id": "00-0040122",
+          "team": "LV",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        }
+      ],
+      "game": "multi",
+      "note": "LATE CHANGE Sat 08:01 AM ET: RJ Harvey UNDER 18.5 \u2192 Ashton Jeanty OVER 27.5 (plan now focuses on A/B picks (this one is a C))",
+      "id": "2026-w15-1797685304-1",
+      "placed_at": "2026-12-19T08:01:44.815347-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 264
     }
   ],
   "superseded": [
@@ -25974,6 +25974,45 @@
       "note": "Claude weekly pick",
       "superseded_at": "2026-12-17T20:54:16.569360-05:00",
       "superseded_reason": "late change before kickoff"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Tyler Higbee",
+          "player_id": "00-0033110",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.9
+        },
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w15-1797547715-2",
+      "placed_at": "2026-12-17T17:48:35.479322-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 264,
+      "note": "Claude weekly pick",
+      "superseded_at": "2026-12-19T08:01:44.815347-05:00",
+      "superseded_reason": "late change before kickoff"
     }
   ],
   "week_budgets": {
@@ -26670,6 +26709,16 @@
       "stake": 5,
       "from": "Daniel Bellinger UNDER 10.5",
       "to": "parlay cancelled",
+      "reason": "plan now focuses on A/B picks (this one is a C)"
+    },
+    {
+      "at": "2026-12-19T08:01-05:00",
+      "week": 15,
+      "game": "parlay leg",
+      "kind": "parlay",
+      "stake": 5,
+      "from": "RJ Harvey UNDER 18.5",
+      "to": "Ashton Jeanty OVER 27.5",
       "reason": "plan now focuses on A/B picks (this one is a C)"
     }
   ]
