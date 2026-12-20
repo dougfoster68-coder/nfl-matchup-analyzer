@@ -21416,6 +21416,308 @@
       "week": 15,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Ashton Jeanty",
+          "player_id": "00-0040122",
+          "team": "LV",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.6
+        }
+      ],
+      "game": "DEN@LV",
+      "id": "2026-w15-1797793180-1",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Ashton Jeanty",
+          "player_id": "00-0040122",
+          "team": "LV",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -135,
+          "grade": "A",
+          "score": 7.6,
+          "alt": "25+"
+        }
+      ],
+      "game": "DEN@LV",
+      "id": "2026-w15-1797793180-2",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -135,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Ashton Jeanty",
+          "player_id": "00-0040122",
+          "team": "LV",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": 205,
+          "grade": "A",
+          "score": 7.6,
+          "alt": "40+"
+        }
+      ],
+      "game": "DEN@LV",
+      "id": "2026-w15-1797793180-3",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 205,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Jonah Coleman",
+          "player_id": "00-0041496",
+          "team": "DEN",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 72.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.4
+        }
+      ],
+      "game": "DEN@LV",
+      "id": "2026-w15-1797793180-4",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Javonte Williams",
+          "player_id": "00-0036997",
+          "team": "DAL",
+          "opp": "LA",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 9.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        }
+      ],
+      "game": "DAL@LA",
+      "id": "2026-w15-1797793180-5",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Tyler Higbee",
+          "player_id": "00-0033110",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 36.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "DAL@LA",
+      "id": "2026-w15-1797793180-6",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Colby Parkinson",
+          "player_id": "00-0036244",
+          "team": "LA",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        }
+      ],
+      "game": "DAL@LA",
+      "id": "2026-w15-1797793180-7",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Michael Mayer",
+          "player_id": "00-0039066",
+          "team": "LV",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 21.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 6.0
+        }
+      ],
+      "game": "DEN@LV",
+      "id": "2026-w15-1797793180-8",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "LV",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 26.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.9
+        }
+      ],
+      "game": "DEN@LV",
+      "id": "2026-w15-1797793180-9",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Mason Taylor",
+          "player_id": "00-0040736",
+          "team": "NYJ",
+          "opp": "ARI",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 21.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 4.9
+        }
+      ],
+      "game": "NYJ@ARI",
+      "id": "2026-w15-1797793180-10",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Braelon Allen",
+          "player_id": "00-0039794",
+          "team": "NYJ",
+          "opp": "ARI",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 4.7
+        }
+      ],
+      "game": "NYJ@ARI",
+      "id": "2026-w15-1797793180-11",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Tre Tucker",
+          "player_id": "00-0038563",
+          "team": "LV",
+          "opp": "DEN",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 4.6
+        }
+      ],
+      "game": "DEN@LV",
+      "id": "2026-w15-1797793180-12",
+      "placed_at": "2026-12-20T13:59:40.690312-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
