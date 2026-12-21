@@ -21718,6 +21718,235 @@
       "week": 15,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Patrick Mahomes",
+          "player_id": "00-0033873",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 231.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.8
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-1",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Patrick Mahomes",
+          "player_id": "00-0033873",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 199.5,
+          "odds": -215,
+          "grade": "B",
+          "score": 6.8,
+          "alt": "200+"
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-2",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -215,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Patrick Mahomes",
+          "player_id": "00-0033873",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 269.5,
+          "odds": 200,
+          "grade": "B",
+          "score": 6.8,
+          "alt": "270+"
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-3",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 200,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 30,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "KC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-4",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "KC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -155,
+          "grade": "B",
+          "score": 6.6,
+          "alt": "25+"
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-5",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -155,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "KC",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": 340,
+          "grade": "B",
+          "score": 6.6,
+          "alt": "40+"
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-6",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": 340,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Tommy DeVito",
+          "player_id": "00-0038476",
+          "team": "NE",
+          "opp": "KC",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 15.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 6.0
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-7",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Rashee Rice",
+          "player_id": "00-0039067",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 35.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.5
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-8",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Kenneth Walker III",
+          "player_id": "00-0038134",
+          "team": "KC",
+          "opp": "NE",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 88.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 4.6
+        }
+      ],
+      "game": "NE@KC",
+      "id": "2026-w15-1797896123-9",
+      "placed_at": "2026-12-21T18:35:23.077474-05:00",
+      "season": 2026,
+      "week": 15,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
