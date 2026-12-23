@@ -45,6 +45,14 @@
      "bets_b": 31,
      "money_a": 69,
      "money_b": 31
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 71,
+     "bets_b": 29,
+     "money_a": 67,
+     "money_b": 33
     }
    ],
    "spread": [
@@ -87,6 +95,14 @@
      "bets_b": 50,
      "money_a": 55,
      "money_b": 45
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -7.0,
+     "bets_a": 51,
+     "bets_b": 49,
+     "money_a": 59,
+     "money_b": 41
     }
    ],
    "total": [
@@ -121,6 +137,14 @@
      "bets_b": 21,
      "money_a": 75,
      "money_b": 25
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 36.5,
+     "bets_a": 80,
+     "bets_b": 20,
+     "money_a": 70,
+     "money_b": 30
     }
    ]
   },
@@ -150,6 +174,14 @@
      "bets_b": 86,
      "money_a": 16,
      "money_b": 84
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 14,
+     "bets_b": 86,
+     "money_a": 17,
+     "money_b": 83
     }
    ],
    "spread": [
@@ -174,6 +206,14 @@
      "line": 3.5,
      "bets_a": 39,
      "bets_b": 61,
+     "money_a": 39,
+     "money_b": 61
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 3.5,
+     "bets_a": 40,
+     "bets_b": 60,
      "money_a": 39,
      "money_b": 61
     }
@@ -218,6 +258,14 @@
      "bets_b": 24,
      "money_a": 73,
      "money_b": 27
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 48.5,
+     "bets_a": 77,
+     "bets_b": 23,
+     "money_a": 73,
+     "money_b": 27
     }
    ]
   },
@@ -239,6 +287,14 @@
      "bets_b": 15,
      "money_a": 86,
      "money_b": 14
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 85,
+     "bets_b": 15,
+     "money_a": 87,
+     "money_b": 13
     }
    ],
    "spread": [
@@ -273,6 +329,14 @@
      "bets_b": 44,
      "money_a": 45,
      "money_b": 55
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -3.0,
+     "bets_a": 55,
+     "bets_b": 45,
+     "money_a": 44,
+     "money_b": 56
     }
    ],
    "total": [
@@ -305,6 +369,14 @@
      "line": 52.5,
      "bets_a": 67,
      "bets_b": 33,
+     "money_a": 78,
+     "money_b": 22
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 52.5,
+     "bets_a": 68,
+     "bets_b": 32,
      "money_a": 78,
      "money_b": 22
     }
@@ -344,6 +416,14 @@
      "bets_b": 80,
      "money_a": 34,
      "money_b": 66
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 20,
+     "bets_b": 80,
+     "money_a": 36,
+     "money_b": 64
     }
    ],
    "spread": [
@@ -386,6 +466,14 @@
      "bets_b": 54,
      "money_a": 62,
      "money_b": 38
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 3.5,
+     "bets_a": 47,
+     "bets_b": 53,
+     "money_a": 63,
+     "money_b": 37
     }
    ],
    "total": [
@@ -410,6 +498,14 @@
      "line": 40.5,
      "bets_a": 81,
      "bets_b": 19,
+     "money_a": 85,
+     "money_b": 15
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 40.5,
+     "bets_a": 82,
+     "bets_b": 18,
      "money_a": 85,
      "money_b": 15
     }
@@ -457,6 +553,14 @@
      "bets_b": 25,
      "money_a": 77,
      "money_b": 23
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -7.0,
+     "bets_a": 74,
+     "bets_b": 26,
+     "money_a": 79,
+     "money_b": 21
     }
    ],
    "total": [
@@ -491,6 +595,14 @@
      "bets_b": 43,
      "money_a": 76,
      "money_b": 24
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 53.5,
+     "bets_a": 58,
+     "bets_b": 42,
+     "money_a": 77,
+     "money_b": 23
     }
    ]
   },
@@ -526,6 +638,14 @@
      "line": 7.0,
      "bets_a": 27,
      "bets_b": 73,
+     "money_a": 16,
+     "money_b": 84
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 7.0,
+     "bets_a": 28,
+     "bets_b": 72,
      "money_a": 16,
      "money_b": 84
     }
@@ -568,6 +688,14 @@
      "line": 42.5,
      "bets_a": 78,
      "bets_b": 22,
+     "money_a": 70,
+     "money_b": 30
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 42.5,
+     "bets_a": 79,
+     "bets_b": 21,
      "money_a": 70,
      "money_b": 30
     }
@@ -615,6 +743,14 @@
      "bets_b": 20,
      "money_a": 54,
      "money_b": 46
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 80,
+     "bets_b": 20,
+     "money_a": 55,
+     "money_b": 45
     }
    ],
    "spread": [
@@ -657,6 +793,14 @@
      "bets_b": 53,
      "money_a": 44,
      "money_b": 56
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -3.0,
+     "bets_a": 46,
+     "bets_b": 54,
+     "money_a": 43,
+     "money_b": 57
     }
    ],
    "total": [
@@ -697,6 +841,14 @@
      "line": 42.5,
      "bets_a": 83,
      "bets_b": 17,
+     "money_a": 85,
+     "money_b": 15
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 42.5,
+     "bets_a": 85,
+     "bets_b": 15,
      "money_a": 85,
      "money_b": 15
     }
@@ -744,6 +896,14 @@
      "bets_b": 34,
      "money_a": 65,
      "money_b": 35
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -3.0,
+     "bets_a": 64,
+     "bets_b": 36,
+     "money_a": 62,
+     "money_b": 38
     }
    ],
    "total": [
@@ -778,6 +938,14 @@
      "bets_b": 16,
      "money_a": 72,
      "money_b": 28
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 42.5,
+     "bets_a": 86,
+     "bets_b": 14,
+     "money_a": 71,
+     "money_b": 29
     }
    ]
   },
@@ -815,6 +983,14 @@
      "bets_b": 52,
      "money_a": 59,
      "money_b": 41
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 6.0,
+     "bets_a": 50,
+     "bets_b": 50,
+     "money_a": 60,
+     "money_b": 40
     }
    ],
    "total": [
@@ -857,6 +1033,14 @@
      "bets_b": 20,
      "money_a": 71,
      "money_b": 29
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 44.5,
+     "bets_a": 82,
+     "bets_b": 18,
+     "money_a": 70,
+     "money_b": 30
     }
    ]
   },
@@ -902,6 +1086,14 @@
      "bets_b": 47,
      "money_a": 86,
      "money_b": 14
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 53,
+     "bets_b": 47,
+     "money_a": 85,
+     "money_b": 15
     }
    ],
    "spread": [
@@ -944,6 +1136,14 @@
      "bets_b": 19,
      "money_a": 76,
      "money_b": 24
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 3.0,
+     "bets_a": 80,
+     "bets_b": 20,
+     "money_a": 81,
+     "money_b": 19
     }
    ],
    "total": [
@@ -978,6 +1178,14 @@
      "bets_b": 19,
      "money_a": 77,
      "money_b": 23
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 40.5,
+     "bets_a": 83,
+     "bets_b": 17,
+     "money_a": 79,
+     "money_b": 21
     }
    ]
   },
@@ -1015,6 +1223,14 @@
      "bets_b": 45,
      "money_a": 46,
      "money_b": 54
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -4.5,
+     "bets_a": 53,
+     "bets_b": 47,
+     "money_a": 48,
+     "money_b": 52
     }
    ],
    "total": [
@@ -1067,6 +1283,14 @@
      "bets_b": 11,
      "money_a": 87,
      "money_b": 13
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 88,
+     "bets_b": 12,
+     "money_a": 84,
+     "money_b": 16
     }
    ]
   },
@@ -1112,6 +1336,14 @@
      "bets_b": 40,
      "money_a": 86,
      "money_b": 14
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 61,
+     "bets_b": 39,
+     "money_a": 87,
+     "money_b": 13
     }
    ],
    "spread": [
@@ -1188,6 +1420,14 @@
      "bets_b": 17,
      "money_a": 85,
      "money_b": 15
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 40.5,
+     "bets_a": 84,
+     "bets_b": 16,
+     "money_a": 84,
+     "money_b": 16
     }
    ]
   },
@@ -1233,6 +1473,14 @@
      "bets_b": 84,
      "money_a": 14,
      "money_b": 86
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 17,
+     "bets_b": 83,
+     "money_a": 14,
+     "money_b": 86
     }
    ],
    "spread": [
@@ -1265,6 +1513,14 @@
      "line": 2.5,
      "bets_a": 46,
      "bets_b": 54,
+     "money_a": 39,
+     "money_b": 61
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 3.0,
+     "bets_a": 47,
+     "bets_b": 53,
      "money_a": 39,
      "money_b": 61
     }
@@ -1301,6 +1557,14 @@
      "bets_b": 38,
      "money_a": 74,
      "money_b": 26
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 51.5,
+     "bets_a": 63,
+     "bets_b": 37,
+     "money_a": 75,
+     "money_b": 25
     }
    ]
   },
@@ -1338,6 +1602,14 @@
      "bets_b": 33,
      "money_a": 64,
      "money_b": 36
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -3.0,
+     "bets_a": 65,
+     "bets_b": 35,
+     "money_a": 58,
+     "money_b": 42
     }
    ],
    "total": [
@@ -1380,6 +1652,14 @@
      "bets_b": 22,
      "money_a": 76,
      "money_b": 24
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 46.5,
+     "bets_a": 79,
+     "bets_b": 21,
+     "money_a": 78,
+     "money_b": 22
     }
    ],
    "moneyline": [
@@ -1406,6 +1686,14 @@
      "bets_b": 10,
      "money_a": 79,
      "money_b": 21
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": null,
+     "bets_a": 90,
+     "bets_b": 10,
+     "money_a": 80,
+     "money_b": 20
     }
    ]
   },
@@ -1451,6 +1739,14 @@
      "bets_b": 42,
      "money_a": 44,
      "money_b": 56
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": -3.5,
+     "bets_a": 56,
+     "bets_b": 44,
+     "money_a": 40,
+     "money_b": 60
     }
    ],
    "total": [
@@ -1530,6 +1826,14 @@
      "bets_b": 71,
      "money_a": 28,
      "money_b": 72
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 6.0,
+     "bets_a": 31,
+     "bets_b": 69,
+     "money_a": 29,
+     "money_b": 71
     }
    ],
    "total": [
@@ -1572,6 +1876,14 @@
      "bets_b": 22,
      "money_a": 76,
      "money_b": 24
+    },
+    {
+     "at": "2026-12-23T17:36+00:00",
+     "line": 50.5,
+     "bets_a": 81,
+     "bets_b": 19,
+     "money_a": 80,
+     "money_b": 20
     }
    ]
   }
