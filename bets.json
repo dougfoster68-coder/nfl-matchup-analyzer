@@ -21947,6 +21947,448 @@
       "week": 15,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Savion Williams",
+          "player_id": "00-0040009",
+          "team": "GB",
+          "opp": "CHI",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 35.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "GB@CHI",
+      "id": "2026-w16-1798214121-1",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "BUF",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 19.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.3
+        },
+        {
+          "player": "Omarion Hampton",
+          "player_id": "00-0040666",
+          "team": "LAC",
+          "opp": "MIA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 70.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.7
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-2",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "PIT",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 230.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.5
+        },
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 30.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-3",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Jordan Mason",
+          "player_id": "00-0037525",
+          "team": "MIN",
+          "opp": "WAS",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 46.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.1
+        },
+        {
+          "player": "Laquon Treadwell",
+          "player_id": "00-0032951",
+          "team": "IND",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 30.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-4",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Ted Hurst III",
+          "player_id": "00-0041048",
+          "team": "TB",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 41.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        },
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-5",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "BUF",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 19.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.3
+        },
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 30.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        },
+        {
+          "player": "Ted Hurst III",
+          "player_id": "00-0041048",
+          "team": "TB",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 41.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-6",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Omarion Hampton",
+          "player_id": "00-0040666",
+          "team": "LAC",
+          "opp": "MIA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 70.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.7
+        },
+        {
+          "player": "Jordan Mason",
+          "player_id": "00-0037525",
+          "team": "MIN",
+          "opp": "WAS",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 46.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.1
+        },
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-7",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "PIT",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 230.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.5
+        },
+        {
+          "player": "Laquon Treadwell",
+          "player_id": "00-0032951",
+          "team": "IND",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 30.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        },
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "BUF",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 19.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-8",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "BUF",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 19.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.3
+        },
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "PIT",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 230.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.5
+        },
+        {
+          "player": "Jordan Mason",
+          "player_id": "00-0037525",
+          "team": "MIN",
+          "opp": "WAS",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 46.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.1
+        },
+        {
+          "player": "Ted Hurst III",
+          "player_id": "00-0041048",
+          "team": "TB",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 41.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-9",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 1228,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Omarion Hampton",
+          "player_id": "00-0040666",
+          "team": "LAC",
+          "opp": "MIA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 70.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.7
+        },
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 30.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.3
+        },
+        {
+          "player": "Laquon Treadwell",
+          "player_id": "00-0032951",
+          "team": "IND",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 30.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        },
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-10",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 1228,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
@@ -26660,7 +27102,8 @@
     "12": 689.44,
     "13": 482.99,
     "14": 371.71,
-    "15": 480.51
+    "15": 480.51,
+    "16": 594.31
   },
   "note": "Bankroll starts in week 1: weeks 1-3 are simulated backtests (flagged backtest); week-4 stakes were rescaled x1.76902 to the week-4 starting bankroll (originals in stake_original).",
   "changes": [
