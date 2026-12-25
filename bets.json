@@ -22389,6 +22389,56 @@
       "week": 16,
       "odds": 1228,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Ty Johnson",
+          "player_id": "00-0035537",
+          "team": "BUF",
+          "opp": "DEN",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 2.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "BUF@DEN",
+      "id": "2026-w16-1798232590-1",
+      "placed_at": "2026-12-25T16:03:10.506485-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "BUF",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 16.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "BUF@DEN",
+      "id": "2026-w16-1798232590-2",
+      "placed_at": "2026-12-25T16:03:10.506485-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
