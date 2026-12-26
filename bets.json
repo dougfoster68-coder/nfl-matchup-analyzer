@@ -22439,6 +22439,56 @@
       "week": 16,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Laquon Treadwell",
+          "player_id": "00-0032951",
+          "team": "IND",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 29.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "CIN@IND",
+      "id": "2026-w16-1798311199-1",
+      "placed_at": "2026-12-26T13:53:19.609951-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Samaje Perine",
+          "player_id": "00-0033526",
+          "team": "CIN",
+          "opp": "IND",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 27.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        }
+      ],
+      "game": "CIN@IND",
+      "id": "2026-w16-1798311199-2",
+      "placed_at": "2026-12-26T13:53:19.609951-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
