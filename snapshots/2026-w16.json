@@ -1246,15 +1246,15 @@
    "player_id": "00-0036442",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 299.5,
-   "pick": "UNDER 299.5",
-   "score": 4.1,
+   "line": 300.5,
+   "pick": "UNDER 300.5",
+   "score": 4.5,
    "grade": "D",
-   "p_over": 0.46,
-   "proj": 288.5,
-   "line_hits": "5/14",
+   "p_over": 0.45,
+   "proj": 288.4,
+   "line_hits": "4/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036442|rushing_yards": {
    "game": "CIN@IND",
@@ -1265,15 +1265,15 @@
    "player_id": "00-0036442",
    "pos": "QB",
    "stat": "rushing_yards",
-   "line": 7.5,
-   "pick": "OVER 7.5",
-   "score": 2.6,
+   "line": 6.5,
+   "pick": "OVER 6.5",
+   "score": 3.4,
    "grade": "D",
-   "p_over": 0.5,
-   "proj": 7.5,
-   "line_hits": "8/14",
+   "p_over": 0.54,
+   "proj": 7.6,
+   "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036410|receiving_yards": {
    "game": "CIN@IND",
@@ -1284,15 +1284,15 @@
    "player_id": "00-0036410",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 75.5,
-   "pick": "UNDER 75.5",
-   "score": 3.8,
+   "line": 77.5,
+   "pick": "UNDER 77.5",
+   "score": 4.1,
    "grade": "D",
-   "p_over": 0.45,
-   "proj": 69.7,
+   "p_over": 0.43,
+   "proj": 69.6,
    "line_hits": "6/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036900|receiving_yards": {
    "game": "CIN@IND",
@@ -1308,12 +1308,12 @@
    "score": 3.0,
    "grade": "D",
    "p_over": 0.4,
-   "proj": 81.9,
+   "proj": 81.7,
    "line_hits": "5/14",
    "traps": [
     "Model likes the under on old usage, but targets rose to 15.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038619|receiving_yards": {
    "game": "CIN@IND",
@@ -1334,7 +1334,7 @@
    "traps": [
     "Line 11.5 vs 26 L5 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0034829|receiving_yards": {
    "game": "CIN@IND",
@@ -1345,15 +1345,15 @@
    "player_id": "00-0034829",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 22.5,
-   "pick": "UNDER 22.5",
-   "score": 3.5,
+   "line": 23.5,
+   "pick": "UNDER 23.5",
+   "score": 3.6,
    "grade": "D",
-   "p_over": 0.49,
-   "proj": 22.0,
+   "p_over": 0.48,
+   "proj": 22.1,
    "line_hits": "6/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041116|receiving_yards": {
    "game": "CIN@IND",
@@ -1369,10 +1369,10 @@
    "score": 3.6,
    "grade": "D",
    "p_over": 0.49,
-   "proj": 10.0,
+   "proj": 10.1,
    "line_hits": "3/8",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039164|passing_yards": {
    "game": "CIN@IND",
@@ -1394,7 +1394,7 @@
     "Line 197.5 vs 117 L5 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but attempts rose to 29.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039164|rushing_yards": {
    "game": "CIN@IND",
@@ -1407,16 +1407,16 @@
    "stat": "rushing_yards",
    "line": 50.5,
    "pick": "UNDER 50.5",
-   "score": 0.9,
+   "score": 0.8,
    "grade": "D",
-   "p_over": 0.46,
-   "proj": 48.0,
+   "p_over": 0.47,
+   "proj": 48.7,
    "line_hits": "2/5",
    "traps": [
     "Line 50.5 vs 35 L5 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but carries rose to 10/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036223|rushing_yards": {
    "game": "CIN@IND",
@@ -1435,7 +1435,7 @@
    "proj": 55.9,
    "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036223|receiving_yards": {
    "game": "CIN@IND",
@@ -1446,15 +1446,15 @@
    "player_id": "00-0036223",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 24.5,
-   "pick": "UNDER 24.5",
-   "score": 3.6,
+   "line": 26.5,
+   "pick": "UNDER 26.5",
+   "score": 4.2,
    "grade": "D",
-   "p_over": 0.37,
+   "p_over": 0.32,
    "proj": 19.6,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041125|rushing_yards": {
    "game": "CIN@IND",
@@ -1470,10 +1470,10 @@
    "score": 4.3,
    "grade": "D",
    "p_over": 0.56,
-   "proj": 24.7,
+   "proj": 24.8,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0032951|receiving_yards": {
    "game": "CIN@IND",
@@ -1484,15 +1484,15 @@
    "player_id": "00-0032951",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 28.5,
-   "pick": "UNDER 28.5",
-   "score": 6.5,
+   "line": 27.5,
+   "pick": "UNDER 27.5",
+   "score": 6.2,
    "grade": "B",
-   "p_over": 0.3,
+   "p_over": 0.32,
    "proj": 18.9,
    "line_hits": "4/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0035021|receiving_yards": {
    "game": "CIN@IND",
@@ -1503,15 +1503,15 @@
    "player_id": "00-0035021",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 16.5,
-   "pick": "UNDER 16.5",
-   "score": 5.0,
+   "line": 15.5,
+   "pick": "UNDER 15.5",
+   "score": 4.7,
    "grade": "C",
-   "p_over": 0.43,
-   "proj": 13.6,
+   "p_over": 0.46,
+   "proj": 13.5,
    "line_hits": "4/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039816|receiving_yards": {
    "game": "CIN@IND",
@@ -1522,17 +1522,17 @@
    "player_id": "00-0039816",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 31.5,
-   "pick": "UNDER 31.5",
-   "score": 3.3,
+   "line": 30.5,
+   "pick": "UNDER 30.5",
+   "score": 3.2,
    "grade": "D",
-   "p_over": 0.25,
+   "p_over": 0.27,
    "proj": 17.8,
    "line_hits": "2/11",
    "traps": [
-    "Line 31.5 vs 21 L11 avg \u2014 gap this big usually means the book knows about an injury or role change"
+    "Line 30.5 vs 21 L11 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040128|receiving_yards": {
    "game": "CIN@IND",
@@ -1548,10 +1548,10 @@
    "score": 3.6,
    "grade": "D",
    "p_over": 0.45,
-   "proj": 42.4,
+   "proj": 42.6,
    "line_hits": "4/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039910|passing_yards": {
    "game": "WAS@MIN",
@@ -1570,7 +1570,7 @@
    "proj": 165.0,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039910|rushing_yards": {
    "game": "WAS@MIN",
@@ -1581,15 +1581,15 @@
    "player_id": "00-0039910",
    "pos": "QB",
    "stat": "rushing_yards",
-   "line": 27.5,
-   "pick": "UNDER 27.5",
-   "score": 5.1,
+   "line": 26.5,
+   "pick": "UNDER 26.5",
+   "score": 4.5,
    "grade": "C",
-   "p_over": 0.35,
-   "proj": 16.8,
-   "line_hits": "6/12",
+   "p_over": 0.37,
+   "proj": 17.0,
+   "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033699|rushing_yards": {
    "game": "WAS@MIN",
@@ -1608,7 +1608,7 @@
    "proj": 18.2,
    "line_hits": "8/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033699|receiving_yards": {
    "game": "WAS@MIN",
@@ -1627,7 +1627,7 @@
    "proj": 6.7,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037256|receiving_yards": {
    "game": "WAS@MIN",
@@ -1648,7 +1648,7 @@
    "traps": [
     "Line 6.5 vs 13 L13 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040242|rushing_yards": {
    "game": "WAS@MIN",
@@ -1664,10 +1664,10 @@
    "score": 4.4,
    "grade": "D",
    "p_over": 0.43,
-   "proj": 43.6,
+   "proj": 43.7,
    "line_hits": "4/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0031588|receiving_yards": {
    "game": "WAS@MIN",
@@ -1683,10 +1683,10 @@
    "score": 2.7,
    "grade": "D",
    "p_over": 0.42,
-   "proj": 38.3,
+   "proj": 38.2,
    "line_hits": "9/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041040|receiving_yards": {
    "game": "WAS@MIN",
@@ -1702,10 +1702,10 @@
    "score": 4.3,
    "grade": "D",
    "p_over": 0.37,
-   "proj": 34.1,
+   "proj": 34.0,
    "line_hits": "5/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037809|receiving_yards": {
    "game": "WAS@MIN",
@@ -1718,13 +1718,13 @@
    "stat": "receiving_yards",
    "line": 29.5,
    "pick": "UNDER 29.5",
-   "score": 5.6,
+   "score": 5.4,
    "grade": "C",
-   "p_over": 0.39,
-   "proj": 23.5,
+   "p_over": 0.4,
+   "proj": 23.6,
    "line_hits": "5/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0029604|passing_yards": {
    "game": "WAS@MIN",
@@ -1740,10 +1740,10 @@
    "score": 6.5,
    "grade": "B",
    "p_over": 0.69,
-   "proj": 297.6,
+   "proj": 297.5,
    "line_hits": "9/15",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0029604|rushing_yards": {
    "game": "WAS@MIN",
@@ -1762,7 +1762,7 @@
    "proj": 1.4,
    "line_hits": "7/15",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033293|rushing_yards": {
    "game": "WAS@MIN",
@@ -1781,7 +1781,7 @@
    "proj": 35.7,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033293|receiving_yards": {
    "game": "WAS@MIN",
@@ -1792,15 +1792,15 @@
    "player_id": "00-0033293",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 15.5,
-   "pick": "OVER 15.5",
-   "score": 3.6,
+   "line": 16.5,
+   "pick": "UNDER 16.5",
+   "score": 2.4,
    "grade": "D",
-   "p_over": 0.5,
+   "p_over": 0.46,
    "proj": 15.4,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037525|rushing_yards": {
    "game": "WAS@MIN",
@@ -1811,15 +1811,15 @@
    "player_id": "00-0037525",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 47.5,
-   "pick": "UNDER 47.5",
-   "score": 7.4,
-   "grade": "B",
-   "p_over": 0.17,
-   "proj": 33.3,
+   "line": 48.5,
+   "pick": "UNDER 48.5",
+   "score": 7.5,
+   "grade": "A",
+   "p_over": 0.16,
+   "proj": 33.4,
    "line_hits": "5/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036322|receiving_yards": {
    "game": "WAS@MIN",
@@ -1835,12 +1835,12 @@
    "score": 3.1,
    "grade": "D",
    "p_over": 0.41,
-   "proj": 69.0,
+   "proj": 68.9,
    "line_hits": "4/13",
    "traps": [
     "Model likes the under on old usage, but targets rose to 14.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038994|receiving_yards": {
    "game": "WAS@MIN",
@@ -1851,15 +1851,15 @@
    "player_id": "00-0038994",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 49.5,
-   "pick": "UNDER 49.5",
-   "score": 3.8,
+   "line": 51.5,
+   "pick": "UNDER 51.5",
+   "score": 4.1,
    "grade": "D",
-   "p_over": 0.39,
-   "proj": 41.0,
+   "p_over": 0.36,
+   "proj": 40.9,
    "line_hits": "5/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040506|receiving_yards": {
    "game": "WAS@MIN",
@@ -1870,15 +1870,15 @@
    "player_id": "00-0040506",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 13.5,
-   "pick": "UNDER 13.5",
-   "score": 3.9,
+   "line": 12.5,
+   "pick": "UNDER 12.5",
+   "score": 3.6,
    "grade": "D",
-   "p_over": 0.42,
+   "p_over": 0.44,
    "proj": 10.3,
    "line_hits": "4/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0035229|receiving_yards": {
    "game": "WAS@MIN",
@@ -1889,15 +1889,15 @@
    "player_id": "00-0035229",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 47.5,
-   "pick": "OVER 47.5",
-   "score": 3.6,
+   "line": 49.5,
+   "pick": "OVER 49.5",
+   "score": 2.2,
    "grade": "D",
-   "p_over": 0.54,
-   "proj": 50.1,
-   "line_hits": "6/13",
+   "p_over": 0.51,
+   "proj": 50.4,
+   "line_hits": "5/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040668|passing_yards": {
    "game": "CLE@BAL",
@@ -1913,13 +1913,13 @@
    "score": 2.1,
    "grade": "D",
    "p_over": 0.32,
-   "proj": 157.2,
+   "proj": 157.1,
    "line_hits": "2/7",
    "traps": [
     "Line 211.5 vs 143 L7 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but attempts rose to 26.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041037|receiving_yards": {
    "game": "CLE@BAL",
@@ -1935,12 +1935,12 @@
    "score": 1.3,
    "grade": "D",
    "p_over": 0.51,
-   "proj": 37.1,
+   "proj": 37.0,
    "line_hits": "7/13",
    "traps": [
     "Model likes the over on old usage, but targets fell to 2.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041547|receiving_yards": {
    "game": "CLE@BAL",
@@ -1956,10 +1956,10 @@
    "score": 3.4,
    "grade": "D",
    "p_over": 0.53,
-   "proj": 49.0,
+   "proj": 48.9,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040663|receiving_yards": {
    "game": "CLE@BAL",
@@ -1970,15 +1970,15 @@
    "player_id": "00-0040663",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 52.5,
-   "pick": "OVER 52.5",
-   "score": 3.7,
+   "line": 53.5,
+   "pick": "OVER 53.5",
+   "score": 3.6,
    "grade": "D",
-   "p_over": 0.56,
-   "proj": 58.2,
+   "p_over": 0.55,
+   "proj": 58.5,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033119|passing_yards": {
    "game": "CLE@BAL",
@@ -1989,15 +1989,15 @@
    "player_id": "00-0033119",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 230.5,
-   "pick": "OVER 230.5",
-   "score": 4.5,
+   "line": 228.5,
+   "pick": "OVER 228.5",
+   "score": 4.7,
    "grade": "C",
-   "p_over": 0.57,
-   "proj": 245.1,
+   "p_over": 0.58,
+   "proj": 245.0,
    "line_hits": "8/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0032764|rushing_yards": {
    "game": "CLE@BAL",
@@ -2013,10 +2013,10 @@
    "score": 4.2,
    "grade": "D",
    "p_over": 0.43,
-   "proj": 53.6,
+   "proj": 53.7,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0034975|rushing_yards": {
    "game": "CLE@BAL",
@@ -2035,7 +2035,7 @@
    "proj": 30.6,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039064|receiving_yards": {
    "game": "CLE@BAL",
@@ -2051,10 +2051,10 @@
    "score": 2.8,
    "grade": "D",
    "p_over": 0.44,
-   "proj": 64.4,
+   "proj": 64.2,
    "line_hits": "8/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0034753|receiving_yards": {
    "game": "CLE@BAL",
@@ -2065,15 +2065,15 @@
    "player_id": "00-0034753",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 25.5,
-   "pick": "UNDER 25.5",
-   "score": 5.5,
+   "line": 24.5,
+   "pick": "UNDER 24.5",
+   "score": 5.1,
    "grade": "C",
-   "p_over": 0.42,
-   "proj": 21.8,
+   "p_over": 0.45,
+   "proj": 21.9,
    "line_hits": "5/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039150|passing_yards": {
    "game": "CAR@PIT",
@@ -2084,15 +2084,15 @@
    "player_id": "00-0039150",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 229.5,
-   "pick": "OVER 229.5",
+   "line": 230.5,
+   "pick": "OVER 230.5",
    "score": 7.5,
    "grade": "B",
    "p_over": 0.71,
-   "proj": 286.4,
+   "proj": 286.3,
    "line_hits": "11/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036555|rushing_yards": {
    "game": "CAR@PIT",
@@ -2108,10 +2108,10 @@
    "score": 3.2,
    "grade": "D",
    "p_over": 0.39,
-   "proj": 66.7,
+   "proj": 66.8,
    "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039491|receiving_yards": {
    "game": "CAR@PIT",
@@ -2127,10 +2127,10 @@
    "score": 2.4,
    "grade": "D",
    "p_over": 0.51,
-   "proj": 45.8,
+   "proj": 45.7,
    "line_hits": "6/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040124|receiving_yards": {
    "game": "CAR@PIT",
@@ -2141,15 +2141,15 @@
    "player_id": "00-0040124",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 73.5,
-   "pick": "UNDER 73.5",
+   "line": 72.5,
+   "pick": "UNDER 72.5",
    "score": 2.7,
    "grade": "D",
    "p_over": 0.48,
-   "proj": 70.6,
+   "proj": 70.5,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037228|rushing_yards": {
    "game": "CAR@PIT",
@@ -2165,10 +2165,10 @@
    "score": 3.5,
    "grade": "D",
    "p_over": 0.49,
-   "proj": 52.5,
+   "proj": 52.6,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0035640|receiving_yards": {
    "game": "CAR@PIT",
@@ -2184,10 +2184,10 @@
    "score": 4.6,
    "grade": "C",
    "p_over": 0.55,
-   "proj": 49.5,
+   "proj": 49.4,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036971|passing_yards": {
    "game": "JAX@DAL",
@@ -2203,12 +2203,12 @@
    "score": 1.6,
    "grade": "D",
    "p_over": 0.54,
-   "proj": 263.6,
+   "proj": 263.5,
    "line_hits": "5/13",
    "traps": [
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036971|rushing_yards": {
    "game": "JAX@DAL",
@@ -2221,15 +2221,15 @@
    "stat": "rushing_yards",
    "line": 10.5,
    "pick": "OVER 10.5",
-   "score": 1.3,
+   "score": 1.4,
    "grade": "D",
-   "p_over": 0.51,
-   "proj": 11.0,
+   "p_over": 0.52,
+   "proj": 11.1,
    "line_hits": "5/13",
    "traps": [
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036158|rushing_yards": {
    "game": "JAX@DAL",
@@ -2248,7 +2248,7 @@
    "proj": 36.4,
    "line_hits": "8/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040719|rushing_yards": {
    "game": "JAX@DAL",
@@ -2259,15 +2259,15 @@
    "player_id": "00-0040719",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 67.5,
-   "pick": "UNDER 67.5",
-   "score": 2.6,
+   "line": 66.5,
+   "pick": "UNDER 66.5",
+   "score": 2.3,
    "grade": "D",
-   "p_over": 0.46,
-   "proj": 65.4,
+   "p_over": 0.48,
+   "proj": 65.5,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040719|receiving_yards": {
    "game": "JAX@DAL",
@@ -2278,15 +2278,15 @@
    "player_id": "00-0040719",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 13.5,
-   "pick": "OVER 13.5",
-   "score": 3.8,
+   "line": 14.5,
+   "pick": "OVER 14.5",
+   "score": 3.4,
    "grade": "D",
-   "p_over": 0.57,
+   "p_over": 0.54,
    "proj": 16.5,
    "line_hits": "8/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0034960|receiving_yards": {
    "game": "JAX@DAL",
@@ -2299,13 +2299,13 @@
    "stat": "receiving_yards",
    "line": 46.5,
    "pick": "OVER 46.5",
-   "score": 3.5,
+   "score": 3.3,
    "grade": "D",
-   "p_over": 0.52,
-   "proj": 47.6,
+   "p_over": 0.51,
+   "proj": 47.5,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038606|receiving_yards": {
    "game": "JAX@DAL",
@@ -2321,12 +2321,12 @@
    "score": 2.8,
    "grade": "D",
    "p_over": 0.41,
-   "proj": 64.5,
+   "proj": 64.4,
    "line_hits": "5/11",
    "traps": [
     "Model likes the under on old usage, but targets rose to 11.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039893|receiving_yards": {
    "game": "JAX@DAL",
@@ -2345,7 +2345,7 @@
    "proj": 11.2,
    "line_hits": "5/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041100|receiving_yards": {
    "game": "JAX@DAL",
@@ -2361,12 +2361,12 @@
    "score": 2.6,
    "grade": "D",
    "p_over": 0.68,
-   "proj": 26.1,
+   "proj": 26.0,
    "line_hits": "8/14",
    "traps": [
     "Line 15.5 vs 29 L14 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038935|receiving_yards": {
    "game": "JAX@DAL",
@@ -2382,10 +2382,10 @@
    "score": 4.0,
    "grade": "D",
    "p_over": 0.45,
-   "proj": 27.0,
+   "proj": 27.1,
    "line_hits": "6/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033077|passing_yards": {
    "game": "JAX@DAL",
@@ -2401,10 +2401,10 @@
    "score": 3.3,
    "grade": "D",
    "p_over": 0.55,
-   "proj": 273.1,
+   "proj": 273.0,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033077|rushing_yards": {
    "game": "JAX@DAL",
@@ -2416,14 +2416,14 @@
    "pos": "QB",
    "stat": "rushing_yards",
    "line": 13.5,
-   "pick": "UNDER 13.5",
-   "score": 1.8,
+   "pick": "OVER 13.5",
+   "score": 3.8,
    "grade": "D",
-   "p_over": 0.49,
-   "proj": 13.3,
+   "p_over": 0.5,
+   "proj": 13.5,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036997|rushing_yards": {
    "game": "JAX@DAL",
@@ -2439,10 +2439,10 @@
    "score": 4.6,
    "grade": "C",
    "p_over": 0.3,
-   "proj": 41.0,
+   "proj": 41.1,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036997|receiving_yards": {
    "game": "JAX@DAL",
@@ -2461,7 +2461,7 @@
    "proj": 11.0,
    "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036358|receiving_yards": {
    "game": "JAX@DAL",
@@ -2477,12 +2477,12 @@
    "score": 2.4,
    "grade": "D",
    "p_over": 0.51,
-   "proj": 90.5,
+   "proj": 90.3,
    "line_hits": "7/14",
    "traps": [
     "Model likes the over on old usage, but targets fell to 7.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037247|receiving_yards": {
    "game": "JAX@DAL",
@@ -2495,13 +2495,13 @@
    "stat": "receiving_yards",
    "line": 71.5,
    "pick": "UNDER 71.5",
-   "score": 3.1,
+   "score": 3.2,
    "grade": "D",
-   "p_over": 0.49,
-   "proj": 70.3,
+   "p_over": 0.48,
+   "proj": 70.1,
    "line_hits": "7/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038400|rushing_yards": {
    "game": "HOU@PHI",
@@ -2531,17 +2531,17 @@
    "player_id": "00-0040785",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 7.5,
-   "pick": "OVER 7.5",
-   "score": 2.6,
+   "line": 8.5,
+   "pick": "OVER 8.5",
+   "score": 2.5,
    "grade": "D",
-   "p_over": 0.66,
+   "p_over": 0.64,
    "proj": 15.9,
    "line_hits": "10/14",
    "traps": [
-    "Line 7.5 vs 19 L14 avg \u2014 gap this big usually means the book knows about an injury or role change"
+    "Line 8.5 vs 19 L14 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041069|receiving_yards": {
    "game": "CIN@IND",
@@ -2560,7 +2560,7 @@
    "proj": 6.1,
    "line_hits": "3/7",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039150|rushing_yards": {
    "game": "CAR@PIT",
@@ -2576,10 +2576,10 @@
    "score": 6.1,
    "grade": "B",
    "p_over": 0.29,
-   "proj": 1.7,
+   "proj": 1.8,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036555|receiving_yards": {
    "game": "CAR@PIT",
@@ -2598,7 +2598,7 @@
    "proj": 25.3,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036139|rushing_yards": {
    "game": "CAR@PIT",
@@ -2617,7 +2617,7 @@
    "proj": 25.3,
    "line_hits": "4/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036139|receiving_yards": {
    "game": "CAR@PIT",
@@ -2636,7 +2636,7 @@
    "proj": 9.9,
    "line_hits": "5/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037228|receiving_yards": {
    "game": "CAR@PIT",
@@ -2647,15 +2647,15 @@
    "player_id": "00-0037228",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 16.5,
-   "pick": "OVER 16.5",
-   "score": 4.8,
+   "line": 17.5,
+   "pick": "OVER 17.5",
+   "score": 4.6,
    "grade": "C",
-   "p_over": 0.59,
+   "p_over": 0.57,
    "proj": 21.1,
    "line_hits": "10/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036252|receiving_yards": {
    "game": "CAR@PIT",
@@ -2671,12 +2671,12 @@
    "score": 2.1,
    "grade": "D",
    "p_over": 0.67,
-   "proj": 17.2,
+   "proj": 17.1,
    "line_hits": "4/7",
    "traps": [
     "Line 9.5 vs 17 L7 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041489|receiving_yards": {
    "game": "CAR@PIT",
@@ -2692,10 +2692,10 @@
    "score": 4.0,
    "grade": "D",
    "p_over": 0.61,
-   "proj": 34.7,
+   "proj": 34.6,
    "line_hits": "7/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036894|receiving_yards": {
    "game": "CAR@PIT",
@@ -2711,10 +2711,10 @@
    "score": 4.8,
    "grade": "C",
    "p_over": 0.52,
-   "proj": 25.1,
+   "proj": 25.2,
    "line_hits": "10/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038558|receiving_yards": {
    "game": "CAR@PIT",
@@ -2751,10 +2751,10 @@
    "score": 3.2,
    "grade": "D",
    "p_over": 0.5,
-   "proj": 256.4,
+   "proj": 256.3,
    "line_hits": "7/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037834|rushing_yards": {
    "game": "SF@KC",
@@ -2765,15 +2765,15 @@
    "player_id": "00-0037834",
    "pos": "QB",
    "stat": "rushing_yards",
-   "line": 15.5,
-   "pick": "OVER 15.5",
-   "score": 3.2,
+   "line": 17.5,
+   "pick": "UNDER 17.5",
+   "score": 3.1,
    "grade": "D",
-   "p_over": 0.54,
-   "proj": 16.7,
+   "p_over": 0.48,
+   "proj": 16.9,
    "line_hits": "8/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033280|rushing_yards": {
    "game": "SF@KC",
@@ -2789,10 +2789,10 @@
    "score": 5.9,
    "grade": "C",
    "p_over": 0.21,
-   "proj": 44.4,
+   "proj": 44.5,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033280|receiving_yards": {
    "game": "SF@KC",
@@ -2811,7 +2811,7 @@
    "proj": 41.8,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041052|rushing_yards": {
    "game": "SF@KC",
@@ -2830,7 +2830,7 @@
    "proj": 25.5,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0031408|receiving_yards": {
    "game": "SF@KC",
@@ -2860,15 +2860,15 @@
    "player_id": "00-0033288",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 64.5,
-   "pick": "UNDER 64.5",
-   "score": 6.6,
+   "line": 62.5,
+   "pick": "UNDER 62.5",
+   "score": 6.2,
    "grade": "B",
-   "p_over": 0.31,
-   "proj": 53.1,
+   "p_over": 0.34,
+   "proj": 53.3,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039923|passing_yards": {
    "game": "NYG@DET",
@@ -2884,10 +2884,10 @@
    "score": 3.8,
    "grade": "D",
    "p_over": 0.45,
-   "proj": 215.2,
+   "proj": 215.1,
    "line_hits": "5/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039923|rushing_yards": {
    "game": "NYG@DET",
@@ -2903,10 +2903,10 @@
    "score": 2.4,
    "grade": "D",
    "p_over": 0.5,
-   "proj": 13.4,
+   "proj": 13.6,
    "line_hits": "5/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039384|rushing_yards": {
    "game": "NYG@DET",
@@ -2928,7 +2928,7 @@
     "Line 23.5 vs 14 L9 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but carries rose to 7.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039384|receiving_yards": {
    "game": "NYG@DET",
@@ -2947,7 +2947,7 @@
    "proj": 9.1,
    "line_hits": "3/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040715|rushing_yards": {
    "game": "NYG@DET",
@@ -2963,10 +2963,10 @@
    "score": 2.7,
    "grade": "D",
    "p_over": 0.42,
-   "proj": 42.5,
+   "proj": 42.6,
    "line_hits": "8/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040715|receiving_yards": {
    "game": "NYG@DET",
@@ -2985,7 +2985,7 @@
    "proj": 15.3,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039337|receiving_yards": {
    "game": "NYG@DET",
@@ -3001,10 +3001,10 @@
    "score": 2.7,
    "grade": "D",
    "p_over": 0.46,
-   "proj": 61.6,
+   "proj": 61.4,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041042|receiving_yards": {
    "game": "NYG@DET",
@@ -3023,7 +3023,7 @@
    "proj": 33.2,
    "line_hits": "5/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037838|receiving_yards": {
    "game": "NYG@DET",
@@ -3036,13 +3036,13 @@
    "stat": "receiving_yards",
    "line": 54.5,
    "pick": "OVER 54.5",
-   "score": 3.1,
+   "score": 3.2,
    "grade": "D",
-   "p_over": 0.5,
-   "proj": 54.9,
+   "p_over": 0.51,
+   "proj": 55.1,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033106|passing_yards": {
    "game": "NYG@DET",
@@ -3058,10 +3058,10 @@
    "score": 4.2,
    "grade": "D",
    "p_over": 0.53,
-   "proj": 263.3,
+   "proj": 263.2,
    "line_hits": "10/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033106|rushing_yards": {
    "game": "NYG@DET",
@@ -3077,10 +3077,10 @@
    "score": 5.0,
    "grade": "C",
    "p_over": 0.64,
-   "proj": 5.0,
+   "proj": 5.1,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039139|rushing_yards": {
    "game": "NYG@DET",
@@ -3096,10 +3096,10 @@
    "score": 3.5,
    "grade": "D",
    "p_over": 0.4,
-   "proj": 93.3,
+   "proj": 93.4,
    "line_hits": "7/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039139|receiving_yards": {
    "game": "NYG@DET",
@@ -3118,7 +3118,7 @@
    "proj": 33.6,
    "line_hits": "6/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033873|passing_yards": {
    "game": "SF@KC",
@@ -3134,10 +3134,10 @@
    "score": 3.8,
    "grade": "D",
    "p_over": 0.61,
-   "proj": 272.4,
+   "proj": 272.3,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033873|rushing_yards": {
    "game": "SF@KC",
@@ -3150,13 +3150,13 @@
    "stat": "rushing_yards",
    "line": 12.5,
    "pick": "UNDER 12.5",
-   "score": 5.2,
+   "score": 5.1,
    "grade": "C",
-   "p_over": 0.21,
-   "proj": 5.3,
+   "p_over": 0.22,
+   "proj": 5.4,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038134|rushing_yards": {
    "game": "SF@KC",
@@ -3172,10 +3172,10 @@
    "score": 4.8,
    "grade": "C",
    "p_over": 0.36,
-   "proj": 63.8,
+   "proj": 63.9,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038134|receiving_yards": {
    "game": "SF@KC",
@@ -3194,7 +3194,7 @@
    "proj": 17.3,
    "line_hits": "5/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041013|rushing_yards": {
    "game": "SF@KC",
@@ -3207,16 +3207,16 @@
    "stat": "rushing_yards",
    "line": 12.5,
    "pick": "OVER 12.5",
-   "score": 1.3,
+   "score": 1.4,
    "grade": "D",
-   "p_over": 0.58,
+   "p_over": 0.59,
    "proj": 20.3,
    "line_hits": "9/14",
    "traps": [
     "Line 12.5 vs 31 L14 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the over on old usage, but carries fell to 2/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038997|receiving_yards": {
    "game": "SF@KC",
@@ -3235,7 +3235,7 @@
    "proj": 32.7,
    "line_hits": "8/15",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039067|receiving_yards": {
    "game": "SF@KC",
@@ -3254,7 +3254,7 @@
    "proj": 39.8,
    "line_hits": "7/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040890|receiving_yards": {
    "game": "SF@KC",
@@ -3273,7 +3273,7 @@
    "proj": 17.5,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0030506|receiving_yards": {
    "game": "SF@KC",
@@ -3289,10 +3289,10 @@
    "score": 2.6,
    "grade": "D",
    "p_over": 0.46,
-   "proj": 56.9,
+   "proj": 57.1,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036637|receiving_yards": {
    "game": "SF@KC",
@@ -3308,10 +3308,10 @@
    "score": 5.7,
    "grade": "C",
    "p_over": 0.66,
-   "proj": 20.4,
+   "proj": 20.5,
    "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0031381|receiving_yards": {
    "game": "LA@SEA",
@@ -3355,7 +3355,7 @@
     "Line 4.5 vs 22 L13 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the over on old usage, but carries fell to 1.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037525|receiving_yards": {
    "game": "WAS@MIN",
@@ -3374,7 +3374,7 @@
    "proj": 1.7,
    "line_hits": "4/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038128|passing_yards": {
    "game": "LAC@MIA",
@@ -3385,15 +3385,15 @@
    "player_id": "00-0038128",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 192.5,
-   "pick": "UNDER 192.5",
-   "score": 3.9,
+   "line": 193.5,
+   "pick": "UNDER 193.5",
+   "score": 4.0,
    "grade": "D",
-   "p_over": 0.43,
-   "proj": 181.3,
+   "p_over": 0.42,
+   "proj": 181.2,
    "line_hits": "5/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038128|rushing_yards": {
    "game": "LAC@MIA",
@@ -3406,13 +3406,13 @@
    "stat": "rushing_yards",
    "line": 26.5,
    "pick": "UNDER 26.5",
-   "score": 4.7,
+   "score": 4.6,
    "grade": "C",
-   "p_over": 0.36,
-   "proj": 18.2,
+   "p_over": 0.37,
+   "proj": 18.4,
    "line_hits": "5/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041523|receiving_yards": {
    "game": "LAC@MIA",
@@ -3423,15 +3423,15 @@
    "player_id": "00-0041523",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 45.5,
-   "pick": "UNDER 45.5",
-   "score": 3.5,
+   "line": 46.5,
+   "pick": "UNDER 46.5",
+   "score": 3.8,
    "grade": "D",
-   "p_over": 0.46,
-   "proj": 43.1,
+   "p_over": 0.44,
+   "proj": 43.0,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041525|receiving_yards": {
    "game": "LAC@MIA",
@@ -3450,7 +3450,7 @@
    "proj": 17.7,
    "line_hits": "4/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037252|receiving_yards": {
    "game": "LAC@MIA",
@@ -3461,15 +3461,15 @@
    "player_id": "00-0037252",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 29.5,
-   "pick": "OVER 29.5",
-   "score": 2.5,
+   "line": 30.5,
+   "pick": "OVER 30.5",
+   "score": 2.2,
    "grade": "D",
-   "p_over": 0.52,
-   "proj": 30.6,
+   "p_over": 0.5,
+   "proj": 30.7,
    "line_hits": "6/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036646|receiving_yards": {
    "game": "ARI@NO",
@@ -3490,7 +3490,7 @@
    "traps": [
     "Line 18.5 vs 11 L12 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041070|receiving_yards": {
    "game": "ARI@NO",
@@ -3506,10 +3506,10 @@
    "score": 2.8,
    "grade": "D",
    "p_over": 0.62,
-   "proj": 43.2,
+   "proj": 43.1,
    "line_hits": "2/5",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041368|receiving_yards": {
    "game": "ARI@NO",
@@ -3525,10 +3525,10 @@
    "score": 2.0,
    "grade": "D",
    "p_over": 0.46,
-   "proj": 50.8,
+   "proj": 50.7,
    "line_hits": "3/5",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037744|receiving_yards": {
    "game": "ARI@NO",
@@ -3544,10 +3544,10 @@
    "score": 2.4,
    "grade": "D",
    "p_over": 0.43,
-   "proj": 58.8,
+   "proj": 59.0,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039376|passing_yards": {
    "game": "ARI@NO",
@@ -3563,12 +3563,12 @@
    "score": 2.7,
    "grade": "D",
    "p_over": 0.33,
-   "proj": 184.7,
+   "proj": 184.6,
    "line_hits": "2/4",
    "traps": [
     "Model likes the under on old usage, but attempts rose to 31.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039376|rushing_yards": {
    "game": "ARI@NO",
@@ -3584,10 +3584,10 @@
    "score": 6.7,
    "grade": "B",
    "p_over": 0.16,
-   "proj": 9.5,
+   "proj": 9.6,
    "line_hits": "1/4",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036973|rushing_yards": {
    "game": "ARI@NO",
@@ -3606,7 +3606,7 @@
    "proj": 46.5,
    "line_hits": "3/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036973|receiving_yards": {
    "game": "ARI@NO",
@@ -3622,10 +3622,10 @@
    "score": 2.8,
    "grade": "D",
    "p_over": 0.52,
-   "proj": 13.2,
+   "proj": 13.1,
    "line_hits": "5/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039373|rushing_yards": {
    "game": "ARI@NO",
@@ -3641,10 +3641,10 @@
    "score": 4.3,
    "grade": "D",
    "p_over": 0.6,
-   "proj": 39.3,
+   "proj": 39.4,
    "line_hits": "3/7",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037239|receiving_yards": {
    "game": "ARI@NO",
@@ -3660,10 +3660,10 @@
    "score": 4.1,
    "grade": "D",
    "p_over": 0.54,
-   "proj": 74.1,
+   "proj": 73.9,
    "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039424|receiving_yards": {
    "game": "ARI@NO",
@@ -3676,15 +3676,15 @@
    "stat": "receiving_yards",
    "line": 24.5,
    "pick": "OVER 24.5",
-   "score": 4.0,
+   "score": 3.9,
    "grade": "D",
-   "p_over": 0.61,
+   "p_over": 0.6,
    "proj": 30.3,
    "line_hits": "11/14",
    "traps": [
     "Model likes the over on old usage, but targets fell to 3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041029|receiving_yards": {
    "game": "ARI@NO",
@@ -3700,10 +3700,10 @@
    "score": 3.7,
    "grade": "D",
    "p_over": 0.38,
-   "proj": 30.3,
+   "proj": 30.2,
    "line_hits": "4/7",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036040|receiving_yards": {
    "game": "ARI@NO",
@@ -3719,10 +3719,10 @@
    "score": 3.1,
    "grade": "D",
    "p_over": 0.44,
-   "proj": 29.7,
+   "proj": 29.9,
    "line_hits": "7/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038476|passing_yards": {
    "game": "NE@NYJ",
@@ -3738,12 +3738,12 @@
    "score": 3.8,
    "grade": "D",
    "p_over": 0.34,
-   "proj": 152.8,
+   "proj": 152.7,
    "line_hits": "2/7",
    "traps": [
     "Model likes the under on old usage, but attempts rose to 31.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038476|rushing_yards": {
    "game": "NE@NYJ",
@@ -3762,7 +3762,7 @@
    "proj": 7.1,
    "line_hits": "3/7",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033555|receiving_yards": {
    "game": "NE@NYJ",
@@ -3778,10 +3778,10 @@
    "score": 3.7,
    "grade": "D",
    "p_over": 0.43,
-   "proj": 30.3,
+   "proj": 30.2,
    "line_hits": "6/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037816|receiving_yards": {
    "game": "NE@NYJ",
@@ -3792,15 +3792,15 @@
    "player_id": "00-0037816",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 24.5,
-   "pick": "OVER 24.5",
-   "score": 6.1,
+   "line": 23.5,
+   "pick": "OVER 23.5",
+   "score": 6.2,
    "grade": "B",
-   "p_over": 0.6,
-   "proj": 30.7,
+   "p_over": 0.61,
+   "proj": 30.6,
    "line_hits": "7/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038621|receiving_yards": {
    "game": "NE@NYJ",
@@ -3816,10 +3816,10 @@
    "score": 4.3,
    "grade": "D",
    "p_over": 0.59,
-   "proj": 33.5,
+   "proj": 33.4,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033090|receiving_yards": {
    "game": "NE@NYJ",
@@ -3832,13 +3832,13 @@
    "stat": "receiving_yards",
    "line": 31.5,
    "pick": "OVER 31.5",
-   "score": 6.9,
+   "score": 7.0,
    "grade": "B",
-   "p_over": 0.68,
-   "proj": 38.5,
+   "p_over": 0.69,
+   "proj": 38.7,
    "line_hits": "10/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041395|receiving_yards": {
    "game": "NE@NYJ",
@@ -3854,10 +3854,10 @@
    "score": 7.1,
    "grade": "B",
    "p_over": 0.73,
-   "proj": 39.1,
+   "proj": 39.3,
    "line_hits": "7/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0030565|passing_yards": {
    "game": "NE@NYJ",
@@ -3873,10 +3873,10 @@
    "score": 4.5,
    "grade": "C",
    "p_over": 0.6,
-   "proj": 232.2,
+   "proj": 232.1,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0030565|rushing_yards": {
    "game": "NE@NYJ",
@@ -3892,10 +3892,10 @@
    "score": 2.0,
    "grade": "D",
    "p_over": 0.5,
-   "proj": 4.4,
+   "proj": 4.5,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038120|rushing_yards": {
    "game": "NE@NYJ",
@@ -3906,15 +3906,15 @@
    "player_id": "00-0038120",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 42.5,
-   "pick": "UNDER 42.5",
-   "score": 4.8,
+   "line": 43.5,
+   "pick": "UNDER 43.5",
+   "score": 5.1,
    "grade": "C",
-   "p_over": 0.47,
-   "proj": 40.4,
+   "p_over": 0.45,
+   "proj": 40.5,
    "line_hits": "3/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038120|receiving_yards": {
    "game": "NE@NYJ",
@@ -3933,7 +3933,7 @@
    "proj": 22.1,
    "line_hits": "4/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039794|rushing_yards": {
    "game": "NE@NYJ",
@@ -3944,15 +3944,15 @@
    "player_id": "00-0039794",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 58.5,
-   "pick": "UNDER 58.5",
-   "score": 2.6,
+   "line": 57.5,
+   "pick": "UNDER 57.5",
+   "score": 2.5,
    "grade": "D",
-   "p_over": 0.46,
-   "proj": 55.0,
+   "p_over": 0.47,
+   "proj": 55.1,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039794|receiving_yards": {
    "game": "NE@NYJ",
@@ -3971,7 +3971,7 @@
    "proj": 10.6,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037740|receiving_yards": {
    "game": "NE@NYJ",
@@ -3982,15 +3982,15 @@
    "player_id": "00-0037740",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 52.5,
-   "pick": "OVER 52.5",
-   "score": 4.9,
+   "line": 53.5,
+   "pick": "OVER 53.5",
+   "score": 4.6,
    "grade": "C",
-   "p_over": 0.61,
-   "proj": 60.2,
+   "p_over": 0.59,
+   "proj": 60.1,
    "line_hits": "8/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039890|receiving_yards": {
    "game": "NE@NYJ",
@@ -4001,15 +4001,15 @@
    "player_id": "00-0039890",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 32.5,
-   "pick": "OVER 32.5",
-   "score": 4.4,
-   "grade": "D",
-   "p_over": 0.58,
-   "proj": 40.3,
+   "line": 30.5,
+   "pick": "OVER 30.5",
+   "score": 4.7,
+   "grade": "C",
+   "p_over": 0.6,
+   "proj": 40.2,
    "line_hits": "6/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041511|receiving_yards": {
    "game": "NE@NYJ",
@@ -4025,12 +4025,12 @@
    "score": 2.5,
    "grade": "D",
    "p_over": 0.71,
-   "proj": 48.3,
+   "proj": 48.2,
    "line_hits": "4/6",
    "traps": [
     "Line 26.5 vs 55 L6 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040736|receiving_yards": {
    "game": "NE@NYJ",
@@ -4046,10 +4046,10 @@
    "score": 5.0,
    "grade": "C",
    "p_over": 0.55,
-   "proj": 25.7,
+   "proj": 25.8,
    "line_hits": "7/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041032|receiving_yards": {
    "game": "NE@NYJ",
@@ -4065,10 +4065,10 @@
    "score": 3.5,
    "grade": "D",
    "p_over": 0.44,
-   "proj": 19.5,
+   "proj": 19.6,
    "line_hits": "5/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040676|passing_yards": {
    "game": "TEN@LV",
@@ -4084,10 +4084,10 @@
    "score": 4.8,
    "grade": "C",
    "p_over": 0.58,
-   "proj": 253.0,
+   "proj": 252.9,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040676|rushing_yards": {
    "game": "TEN@LV",
@@ -4100,13 +4100,13 @@
    "stat": "rushing_yards",
    "line": 14.5,
    "pick": "OVER 14.5",
-   "score": 2.7,
+   "score": 2.8,
    "grade": "D",
-   "p_over": 0.54,
-   "proj": 16.1,
+   "p_over": 0.55,
+   "proj": 16.3,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0035261|rushing_yards": {
    "game": "TEN@LV",
@@ -4122,12 +4122,12 @@
    "score": 3.3,
    "grade": "D",
    "p_over": 0.37,
-   "proj": 76.8,
+   "proj": 76.9,
    "line_hits": "5/14",
    "traps": [
     "Model likes the under on old usage, but carries rose to 26.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0035261|receiving_yards": {
    "game": "TEN@LV",
@@ -4146,7 +4146,7 @@
    "proj": 11.8,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041562|passing_yards": {
    "game": "TEN@LV",
@@ -4165,7 +4165,7 @@
    "proj": 215.3,
    "line_hits": "1/6",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041562|rushing_yards": {
    "game": "TEN@LV",
@@ -4176,15 +4176,15 @@
    "player_id": "00-0041562",
    "pos": "QB",
    "stat": "rushing_yards",
-   "line": 19.5,
-   "pick": "OVER 19.5",
-   "score": 4.0,
+   "line": 20.5,
+   "pick": "OVER 20.5",
+   "score": 3.8,
    "grade": "D",
-   "p_over": 0.62,
-   "proj": 26.2,
+   "p_over": 0.61,
+   "proj": 26.5,
    "line_hits": "3/6",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040122|rushing_yards": {
    "game": "TEN@LV",
@@ -4203,7 +4203,7 @@
    "proj": 32.0,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040122|receiving_yards": {
    "game": "TEN@LV",
@@ -4219,10 +4219,10 @@
    "score": 5.4,
    "grade": "C",
    "p_over": 0.62,
-   "proj": 44.4,
+   "proj": 44.3,
    "line_hits": "10/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040878|rushing_yards": {
    "game": "TEN@LV",
@@ -4241,7 +4241,7 @@
    "proj": 27.7,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038563|receiving_yards": {
    "game": "TEN@LV",
@@ -4257,10 +4257,10 @@
    "score": 5.3,
    "grade": "C",
    "p_over": 0.69,
-   "proj": 50.5,
+   "proj": 50.3,
    "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039066|receiving_yards": {
    "game": "TEN@LV",
@@ -4292,13 +4292,13 @@
    "stat": "receiving_yards",
    "line": 78.5,
    "pick": "UNDER 78.5",
-   "score": 5.4,
+   "score": 5.2,
    "grade": "C",
-   "p_over": 0.3,
-   "proj": 62.7,
+   "p_over": 0.31,
+   "proj": 63.0,
    "line_hits": "6/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0035710|passing_yards": {
    "game": "CIN@IND",
@@ -4314,12 +4314,12 @@
    "score": 3.1,
    "grade": "D",
    "p_over": 0.44,
-   "proj": 193.6,
+   "proj": 193.5,
    "line_hits": "4/11",
    "traps": [
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0035710|rushing_yards": {
    "game": "CIN@IND",
@@ -4335,12 +4335,12 @@
    "score": 2.4,
    "grade": "D",
    "p_over": 0.66,
-   "proj": 12.5,
+   "proj": 12.6,
    "line_hits": "4/11",
    "traps": [
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0034855|passing_yards": {
    "game": "TB@ATL",
@@ -4359,7 +4359,7 @@
    "proj": 214.8,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0034855|rushing_yards": {
    "game": "TB@ATL",
@@ -4375,10 +4375,10 @@
    "score": 4.8,
    "grade": "C",
    "p_over": 0.3,
-   "proj": 9.5,
+   "proj": 9.6,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038951|rushing_yards": {
    "game": "TB@ATL",
@@ -4400,7 +4400,7 @@
     "Line 74.5 vs 23 L9 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but carries rose to 8.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040429|receiving_yards": {
    "game": "TB@ATL",
@@ -4419,7 +4419,7 @@
    "proj": 22.3,
    "line_hits": "2/4",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039855|receiving_yards": {
    "game": "TB@ATL",
@@ -4435,12 +4435,12 @@
    "score": 3.6,
    "grade": "D",
    "p_over": 0.09,
-   "proj": 10.7,
+   "proj": 10.6,
    "line_hits": "0/4",
    "traps": [
     "Line 26.5 vs 12 L4 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040129|receiving_yards": {
    "game": "TB@ATL",
@@ -4453,13 +4453,13 @@
    "stat": "receiving_yards",
    "line": 37.5,
    "pick": "UNDER 37.5",
-   "score": 2.5,
+   "score": 2.6,
    "grade": "D",
-   "p_over": 0.45,
-   "proj": 34.9,
+   "p_over": 0.44,
+   "proj": 34.8,
    "line_hits": "8/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041048|receiving_yards": {
    "game": "TB@ATL",
@@ -4475,10 +4475,10 @@
    "score": 6.6,
    "grade": "B",
    "p_over": 0.29,
-   "proj": 28.3,
+   "proj": 28.2,
    "line_hits": "3/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038129|receiving_yards": {
    "game": "TB@ATL",
@@ -4494,10 +4494,10 @@
    "score": 4.7,
    "grade": "C",
    "p_over": 0.54,
-   "proj": 27.4,
+   "proj": 27.6,
    "line_hits": "8/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036970|receiving_yards": {
    "game": "TB@ATL",
@@ -4508,17 +4508,17 @@
    "player_id": "00-0036970",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 44.5,
-   "pick": "UNDER 44.5",
-   "score": 5.3,
+   "line": 45.5,
+   "pick": "UNDER 45.5",
+   "score": 5.4,
    "grade": "C",
-   "p_over": 0.24,
-   "proj": 31.2,
+   "p_over": 0.23,
+   "proj": 31.4,
    "line_hits": "4/14",
    "traps": [
     "Model likes the under on old usage, but targets rose to 7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040668|rushing_yards": {
    "game": "CLE@BAL",
@@ -4534,12 +4534,12 @@
    "score": 4.1,
    "grade": "D",
    "p_over": 0.37,
-   "proj": 19.0,
+   "proj": 19.2,
    "line_hits": "2/7",
    "traps": [
     "Model likes the under on old usage, but carries rose to 7.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033119|rushing_yards": {
    "game": "CLE@BAL",
@@ -4558,7 +4558,7 @@
    "proj": 3.0,
    "line_hits": "7/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036355|passing_yards": {
    "game": "LAC@MIA",
@@ -4569,15 +4569,15 @@
    "player_id": "00-0036355",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 223.5,
-   "pick": "UNDER 223.5",
+   "line": 222.5,
+   "pick": "UNDER 222.5",
    "score": 4.0,
    "grade": "D",
    "p_over": 0.42,
-   "proj": 208.3,
+   "proj": 208.2,
    "line_hits": "4/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036355|rushing_yards": {
    "game": "LAC@MIA",
@@ -4588,15 +4588,15 @@
    "player_id": "00-0036355",
    "pos": "QB",
    "stat": "rushing_yards",
-   "line": 25.5,
-   "pick": "UNDER 25.5",
-   "score": 5.6,
-   "grade": "C",
-   "p_over": 0.3,
-   "proj": 15.8,
-   "line_hits": "7/13",
+   "line": 26.5,
+   "pick": "UNDER 26.5",
+   "score": 6.1,
+   "grade": "B",
+   "p_over": 0.28,
+   "proj": 16.0,
+   "line_hits": "6/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040666|rushing_yards": {
    "game": "LAC@MIA",
@@ -4612,10 +4612,10 @@
    "score": 7.7,
    "grade": "A",
    "p_over": 0.25,
-   "proj": 52.0,
+   "proj": 52.1,
    "line_hits": "4/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039915|receiving_yards": {
    "game": "LAC@MIA",
@@ -4626,15 +4626,15 @@
    "player_id": "00-0039915",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 64.5,
-   "pick": "UNDER 64.5",
-   "score": 6.7,
+   "line": 63.5,
+   "pick": "UNDER 63.5",
+   "score": 6.6,
    "grade": "B",
-   "p_over": 0.26,
-   "proj": 44.3,
+   "p_over": 0.27,
+   "proj": 44.2,
    "line_hits": "4/11",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040867|receiving_yards": {
    "game": "HOU@PHI",
@@ -4794,7 +4794,7 @@
    "traps": [
     "Line 10.5 vs 2 L4 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040237|receiving_yards": {
    "game": "TB@ATL",
@@ -4815,7 +4815,7 @@
    "traps": [
     "Line 7.5 vs 22 L14 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039344|rushing_yards": {
    "game": "CAR@PIT",
@@ -4834,7 +4834,7 @@
    "proj": 15.6,
    "line_hits": "2/5",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039739|receiving_yards": {
    "game": "CAR@PIT",
@@ -4856,7 +4856,7 @@
     "Line 5.5 vs 30 L10 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the over on old usage, but targets fell to 1.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041013|receiving_yards": {
    "game": "SF@KC",
@@ -4877,7 +4877,7 @@
    "traps": [
     "Line 10.5 vs 28 L14 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039894|receiving_yards": {
    "game": "SF@KC",
@@ -4893,12 +4893,12 @@
    "score": 2.1,
    "grade": "D",
    "p_over": 0.66,
-   "proj": 22.4,
+   "proj": 22.3,
    "line_hits": "9/14",
    "traps": [
     "Line 12.5 vs 26 L14 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041503|receiving_yards": {
    "game": "JAX@DAL",
@@ -4917,7 +4917,7 @@
    "proj": 12.3,
    "line_hits": "8/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039410|receiving_yards": {
    "game": "JAX@DAL",
@@ -4933,10 +4933,10 @@
    "score": 6.3,
    "grade": "B",
    "p_over": 0.69,
-   "proj": 39.3,
+   "proj": 39.2,
    "line_hits": "9/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038555|rushing_yards": {
    "game": "HOU@PHI",
@@ -5060,7 +5060,7 @@
    "traps": [
     "Line 10.5 vs 25 L13 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0034975|receiving_yards": {
    "game": "CLE@BAL",
@@ -5076,10 +5076,10 @@
    "score": 3.7,
    "grade": "D",
    "p_over": 0.39,
-   "proj": 14.5,
+   "proj": 14.4,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040666|receiving_yards": {
    "game": "LAC@MIA",
@@ -5090,15 +5090,15 @@
    "player_id": "00-0040666",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 10.5,
-   "pick": "UNDER 10.5",
-   "score": 5.5,
+   "line": 9.5,
+   "pick": "UNDER 9.5",
+   "score": 4.8,
    "grade": "C",
-   "p_over": 0.37,
+   "p_over": 0.42,
    "proj": 7.7,
    "line_hits": "4/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041529|receiving_yards": {
    "game": "LAC@MIA",
@@ -5117,7 +5117,7 @@
    "proj": 16.1,
    "line_hits": "5/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037801|receiving_yards": {
    "game": "JAX@DAL",
@@ -5128,15 +5128,15 @@
    "player_id": "00-0037801",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 6.5,
-   "pick": "OVER 6.5",
-   "score": 3.0,
+   "line": 5.5,
+   "pick": "OVER 5.5",
+   "score": 3.4,
    "grade": "D",
-   "p_over": 0.55,
-   "proj": 7.8,
+   "p_over": 0.58,
+   "proj": 7.7,
    "line_hits": "5/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039530|receiving_yards": {
    "game": "JAX@DAL",
@@ -5152,10 +5152,10 @@
    "score": 5.0,
    "grade": "C",
    "p_over": 0.29,
-   "proj": 10.4,
+   "proj": 10.5,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036265|rushing_yards": {
    "game": "HOU@PHI",
@@ -5350,17 +5350,17 @@
    "player_id": "00-0040784",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 41.5,
-   "pick": "UNDER 41.5",
-   "score": 2.1,
+   "line": 40.5,
+   "pick": "UNDER 40.5",
+   "score": 2.0,
    "grade": "D",
-   "p_over": 0.37,
+   "p_over": 0.39,
    "proj": 34.8,
    "line_hits": "7/11",
    "traps": [
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040784|receiving_yards": {
    "game": "CLE@BAL",
@@ -5382,7 +5382,7 @@
     "Line 6.5 vs 20 L11 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040466|rushing_yards": {
    "game": "CLE@BAL",
@@ -5393,17 +5393,17 @@
    "player_id": "00-0040466",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 11.5,
-   "pick": "OVER 11.5",
-   "score": 2.2,
+   "line": 12.5,
+   "pick": "OVER 12.5",
+   "score": 2.0,
    "grade": "D",
-   "p_over": 0.57,
+   "p_over": 0.56,
    "proj": 17.2,
-   "line_hits": "5/9",
+   "line_hits": "4/9",
    "traps": [
-    "Line 11.5 vs 24 L9 avg \u2014 gap this big usually means the book knows about an injury or role change"
+    "Line 12.5 vs 24 L9 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036963|receiving_yards": {
    "game": "NYG@DET",
@@ -5416,13 +5416,13 @@
    "stat": "receiving_yards",
    "line": 73.5,
    "pick": "UNDER 73.5",
-   "score": 4.2,
+   "score": 4.4,
    "grade": "D",
-   "p_over": 0.41,
-   "proj": 63.9,
+   "p_over": 0.4,
+   "proj": 63.8,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0039405|receiving_yards": {
    "game": "HOU@PHI",
@@ -5452,17 +5452,15 @@
    "player_id": "00-0040162",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 12.5,
-   "pick": "OVER 12.5",
-   "score": 2.5,
-   "grade": "D",
-   "p_over": 0.62,
+   "line": 13.5,
+   "pick": "OVER 13.5",
+   "score": 5.3,
+   "grade": "C",
+   "p_over": 0.6,
    "proj": 17.8,
    "line_hits": "5/9",
-   "traps": [
-    "Line 12.5 vs 24 L9 avg \u2014 gap this big usually means the book knows about an injury or role change"
-   ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "traps": [],
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040162|receiving_yards": {
    "game": "CLE@BAL",
@@ -5481,7 +5479,7 @@
    "proj": 18.9,
    "line_hits": "5/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036407|receiving_yards": {
    "game": "CLE@BAL",
@@ -5500,7 +5498,7 @@
    "proj": 27.8,
    "line_hits": "8/13",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0032764|receiving_yards": {
    "game": "CLE@BAL",
@@ -5519,7 +5517,7 @@
    "proj": 5.4,
    "line_hits": "5/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040870|receiving_yards": {
    "game": "CLE@BAL",
@@ -5535,12 +5533,12 @@
    "score": 1.7,
    "grade": "D",
    "p_over": 0.45,
-   "proj": 31.9,
+   "proj": 31.8,
    "line_hits": "4/8",
    "traps": [
     "Model likes the under on old usage, but targets rose to 7.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038797|rushing_yards": {
    "game": "LA@SEA",
@@ -5589,15 +5587,17 @@
    "player_id": "00-0041132",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 4.5,
-   "pick": "OVER 4.5",
-   "score": 3.9,
+   "line": 2.5,
+   "pick": "OVER 2.5",
+   "score": 2.1,
    "grade": "D",
-   "p_over": 0.58,
+   "p_over": 0.65,
    "proj": 6.7,
    "line_hits": "6/12",
-   "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "traps": [
+    "Line 2.5 vs 8 L12 avg \u2014 gap this big usually means the book knows about an injury or role change"
+   ],
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036415|receiving_yards": {
    "game": "WAS@MIN",
@@ -5616,7 +5616,7 @@
    "proj": 10.7,
    "line_hits": "2/6",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036875|rushing_yards": {
    "game": "NE@NYJ",
@@ -5632,12 +5632,12 @@
    "score": 4.8,
    "grade": "C",
    "p_over": 0.23,
-   "proj": 46.3,
+   "proj": 46.4,
    "line_hits": "4/14",
    "traps": [
     "Model likes the under on old usage, but carries rose to 17.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0036875|receiving_yards": {
    "game": "NE@NYJ",
@@ -5656,7 +5656,7 @@
    "proj": 21.7,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040598|receiving_yards": {
    "game": "GB@CHI",
@@ -5689,15 +5689,15 @@
    "player_id": "00-0033526",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 23.5,
-   "pick": "UNDER 23.5",
-   "score": 5.2,
+   "line": 24.5,
+   "pick": "UNDER 24.5",
+   "score": 5.5,
    "grade": "C",
-   "p_over": 0.44,
+   "p_over": 0.42,
    "proj": 20.3,
    "line_hits": "4/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038597|rushing_yards": {
    "game": "CIN@IND",
@@ -5713,10 +5713,10 @@
    "score": 4.8,
    "grade": "C",
    "p_over": 0.32,
-   "proj": 42.5,
+   "proj": 42.6,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0038597|receiving_yards": {
    "game": "CIN@IND",
@@ -5727,15 +5727,15 @@
    "player_id": "00-0038597",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 19.5,
-   "pick": "OVER 19.5",
-   "score": 3.7,
+   "line": 18.5,
+   "pick": "OVER 18.5",
+   "score": 4.2,
    "grade": "D",
-   "p_over": 0.53,
+   "p_over": 0.55,
    "proj": 20.9,
-   "line_hits": "8/14",
+   "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040242|receiving_yards": {
    "game": "WAS@MIN",
@@ -5754,7 +5754,7 @@
    "proj": 4.7,
    "line_hits": "6/10",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040879|receiving_yards": {
    "game": "CLE@BAL",
@@ -5765,15 +5765,17 @@
    "player_id": "00-0040879",
    "pos": "TE",
    "stat": "receiving_yards",
-   "line": 10.5,
-   "pick": "OVER 10.5",
-   "score": 4.7,
-   "grade": "C",
-   "p_over": 0.6,
+   "line": 9.5,
+   "pick": "OVER 9.5",
+   "score": 2.3,
+   "grade": "D",
+   "p_over": 0.63,
    "proj": 14.7,
    "line_hits": "6/10",
-   "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "traps": [
+    "Line 9.5 vs 18 L10 avg \u2014 gap this big usually means the book knows about an injury or role change"
+   ],
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037746|rushing_yards": {
    "game": "TB@ATL",
@@ -5784,17 +5786,17 @@
    "player_id": "00-0037746",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 59.5,
-   "pick": "UNDER 59.5",
+   "line": 60.5,
+   "pick": "UNDER 60.5",
    "score": 4.3,
    "grade": "D",
-   "p_over": 0.05,
-   "proj": 25.9,
+   "p_over": 0.04,
+   "proj": 26.0,
    "line_hits": "1/7",
    "traps": [
-    "Line 59.5 vs 34 L7 avg \u2014 gap this big usually means the book knows about an injury or role change"
+    "Line 60.5 vs 34 L7 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041027|rushing_yards": {
    "game": "ARI@NO",
@@ -5810,12 +5812,12 @@
    "score": 2.1,
    "grade": "D",
    "p_over": 0.59,
-   "proj": 40.9,
+   "proj": 41.0,
    "line_hits": "3/6",
    "traps": [
     "Missed the team's last game \u2014 line may assume limited snaps"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0030279|receiving_yards": {
    "game": "SF@KC",
@@ -5831,10 +5833,10 @@
    "score": 6.2,
    "grade": "B",
    "p_over": 0.29,
-   "proj": 28.2,
+   "proj": 28.1,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0033526|receiving_yards": {
    "game": "CIN@IND",
@@ -5853,7 +5855,7 @@
    "proj": 11.1,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0037741|receiving_yards": {
    "game": "TB@ATL",
@@ -5869,10 +5871,10 @@
    "score": 3.1,
    "grade": "D",
    "p_over": 0.44,
-   "proj": 38.3,
+   "proj": 38.2,
    "line_hits": "6/12",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0041044|receiving_yards": {
    "game": "TB@ATL",
@@ -5883,18 +5885,18 @@
    "player_id": "00-0041044",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 35.5,
-   "pick": "UNDER 35.5",
-   "score": 2.8,
+   "line": 32.5,
+   "pick": "UNDER 32.5",
+   "score": 2.6,
    "grade": "D",
-   "p_over": 0.21,
+   "p_over": 0.24,
    "proj": 16.3,
    "line_hits": "1/11",
    "traps": [
-    "Line 35.5 vs 19 L11 avg \u2014 gap this big usually means the book knows about an injury or role change",
+    "Line 32.5 vs 19 L11 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but targets rose to 4.7/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040170|receiving_yards": {
    "game": "TEN@LV",
@@ -5910,12 +5912,12 @@
    "score": 3.6,
    "grade": "D",
    "p_over": 0.2,
-   "proj": 33.8,
+   "proj": 33.7,
    "line_hits": "3/14",
    "traps": [
     "Line 52.5 vs 36 L14 avg \u2014 gap this big usually means the book knows about an injury or role change"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040522|receiving_yards": {
    "game": "TEN@LV",
@@ -5931,13 +5933,13 @@
    "score": 3.0,
    "grade": "D",
    "p_over": 0.13,
-   "proj": 25.5,
+   "proj": 25.4,
    "line_hits": "1/7",
    "traps": [
     "Line 51.5 vs 27 L7 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but targets rose to 7.3/game"
    ],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0032775|receiving_yards": {
    "game": "SF@KC",
@@ -5948,15 +5950,15 @@
    "player_id": "00-0032775",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 18.5,
-   "pick": "UNDER 18.5",
-   "score": 3.0,
+   "line": 17.5,
+   "pick": "UNDER 17.5",
+   "score": 2.8,
    "grade": "D",
-   "p_over": 0.43,
-   "proj": 15.4,
+   "p_over": 0.45,
+   "proj": 15.3,
    "line_hits": "3/5",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
   },
   "00-0040172|receiving_yards": {
    "game": "SF@KC",
@@ -5967,15 +5969,139 @@
    "player_id": "00-0040172",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 31.5,
-   "pick": "UNDER 31.5",
-   "score": 5.8,
-   "grade": "C",
-   "p_over": 0.37,
-   "proj": 22.1,
+   "line": 32.5,
+   "pick": "UNDER 32.5",
+   "score": 6.0,
+   "grade": "B",
+   "p_over": 0.35,
+   "proj": 22.0,
    "line_hits": "4/9",
    "traps": [],
-   "captured_at": "2026-12-26T02:15-05:00"
+   "captured_at": "2026-12-26T09:13-05:00"
+  },
+  "00-0035891|receiving_yards": {
+   "game": "WAS@MIN",
+   "kickoff": "2026-12-26 20:00",
+   "team": "MIN",
+   "opp": "WAS",
+   "player": "Cody White",
+   "player_id": "00-0035891",
+   "pos": "WR",
+   "stat": "receiving_yards",
+   "line": 0.5,
+   "pick": "OVER 0.5",
+   "score": 2.5,
+   "grade": "D",
+   "p_over": 0.74,
+   "proj": 9.4,
+   "line_hits": "7/12",
+   "traps": [
+    "Line 0.5 vs 11 L12 avg \u2014 gap this big usually means the book knows about an injury or role change"
+   ],
+   "captured_at": "2026-12-26T09:13-05:00"
+  },
+  "00-0040509|receiving_yards": {
+   "game": "WAS@MIN",
+   "kickoff": "2026-12-26 20:00",
+   "team": "MIN",
+   "opp": "WAS",
+   "player": "Ben Yurosek",
+   "player_id": "00-0040509",
+   "pos": "TE",
+   "stat": "receiving_yards",
+   "line": 0.5,
+   "pick": "OVER 0.5",
+   "score": 4.3,
+   "grade": "D",
+   "p_over": 0.95,
+   "proj": 15.7,
+   "line_hits": "6/7",
+   "traps": [
+    "Line 0.5 vs 15 L7 avg \u2014 gap this big usually means the book knows about an injury or role change"
+   ],
+   "captured_at": "2026-12-26T09:13-05:00"
+  },
+  "00-0036906|rushing_yards": {
+   "game": "TB@ATL",
+   "kickoff": "2026-12-27 13:00",
+   "team": "ATL",
+   "opp": "TB",
+   "player": "Khalil Herbert",
+   "player_id": "00-0036906",
+   "pos": "RB",
+   "stat": "rushing_yards",
+   "line": 9.5,
+   "pick": "UNDER 9.5",
+   "score": 4.3,
+   "grade": "D",
+   "p_over": 0.07,
+   "proj": 2.7,
+   "line_hits": "1/7",
+   "traps": [
+    "Line 9.5 vs 4 L7 avg \u2014 gap this big usually means the book knows about an injury or role change"
+   ],
+   "captured_at": "2026-12-26T09:13-05:00"
+  },
+  "00-0037005|receiving_yards": {
+   "game": "CAR@PIT",
+   "kickoff": "2026-12-27 13:00",
+   "team": "CAR",
+   "opp": "PIT",
+   "player": "Tommy Tremble",
+   "player_id": "00-0037005",
+   "pos": "TE",
+   "stat": "receiving_yards",
+   "line": 35.5,
+   "pick": "UNDER 35.5",
+   "score": 3.3,
+   "grade": "D",
+   "p_over": 0.3,
+   "proj": 23.4,
+   "line_hits": "6/14",
+   "traps": [
+    "Model likes the under on old usage, but targets rose to 6.3/game"
+   ],
+   "captured_at": "2026-12-26T09:13-05:00"
+  },
+  "00-0040187|receiving_yards": {
+   "game": "CAR@PIT",
+   "kickoff": "2026-12-27 13:00",
+   "team": "CAR",
+   "opp": "PIT",
+   "player": "Mitchell Evans",
+   "player_id": "00-0040187",
+   "pos": "TE",
+   "stat": "receiving_yards",
+   "line": 14.5,
+   "pick": "UNDER 14.5",
+   "score": 2.3,
+   "grade": "D",
+   "p_over": 0.48,
+   "proj": 13.7,
+   "line_hits": "8/14",
+   "traps": [],
+   "captured_at": "2026-12-26T09:13-05:00"
+  },
+  "00-0031236|receiving_yards": {
+   "game": "SF@KC",
+   "kickoff": "2026-12-27 16:25",
+   "team": "SF",
+   "opp": "KC",
+   "player": "Brandin Cooks",
+   "player_id": "00-0031236",
+   "pos": "WR",
+   "stat": "receiving_yards",
+   "line": 9.5,
+   "pick": "UNDER 9.5",
+   "score": 1.1,
+   "grade": "D",
+   "p_over": 0.43,
+   "proj": 8.1,
+   "line_hits": "3/5",
+   "traps": [
+    "Missed the team's last game \u2014 line may assume limited snaps"
+   ],
+   "captured_at": "2026-12-26T09:13-05:00"
   }
  },
  "dogs": {
