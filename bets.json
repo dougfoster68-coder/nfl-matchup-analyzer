@@ -22089,43 +22089,6 @@
       "stake": 5,
       "legs": [
         {
-          "player": "Ted Hurst III",
-          "player_id": "00-0041048",
-          "team": "TB",
-          "opp": "ATL",
-          "stat": "receiving_yards",
-          "side": "under",
-          "line": 41.5,
-          "odds": -110,
-          "grade": "B",
-          "score": 6.7
-        },
-        {
-          "player": "Derrick Henry",
-          "player_id": "00-0032764",
-          "team": "BAL",
-          "opp": "CLE",
-          "stat": "receiving_yards",
-          "side": "under",
-          "line": 8.5,
-          "odds": -110,
-          "grade": "B",
-          "score": 6.7
-        }
-      ],
-      "game": "multi",
-      "id": "2026-w16-1798214121-5",
-      "placed_at": "2026-12-25T10:55:21.181361-05:00",
-      "season": 2026,
-      "week": 16,
-      "odds": 264,
-      "note": "Claude weekly pick"
-    },
-    {
-      "kind": "parlay",
-      "stake": 5,
-      "legs": [
-        {
           "player": "RJ Harvey",
           "player_id": "00-0040730",
           "team": "DEN",
@@ -22488,6 +22451,108 @@
       "season": 2026,
       "week": 16,
       "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 25,
+      "legs": [
+        {
+          "player": "Jordan Mason",
+          "player_id": "00-0037525",
+          "team": "MIN",
+          "opp": "WAS",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 47.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.4
+        }
+      ],
+      "game": "WAS@MIN",
+      "id": "2026-w16-1798324526-1",
+      "placed_at": "2026-12-26T17:35:26.317573-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Kirk Cousins",
+          "player_id": "00-0029604",
+          "team": "MIN",
+          "opp": "WAS",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 245.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.5
+        }
+      ],
+      "game": "WAS@MIN",
+      "id": "2026-w16-1798324526-2",
+      "placed_at": "2026-12-26T17:35:26.317573-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Kirk Cousins",
+          "player_id": "00-0029604",
+          "team": "MIN",
+          "opp": "WAS",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 219.5,
+          "odds": -185,
+          "grade": "B",
+          "score": 6.5,
+          "alt": "220+"
+        }
+      ],
+      "game": "WAS@MIN",
+      "id": "2026-w16-1798324526-3",
+      "placed_at": "2026-12-26T17:35:26.317573-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -185,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Kirk Cousins",
+          "player_id": "00-0029604",
+          "team": "MIN",
+          "opp": "WAS",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 289.5,
+          "odds": 215,
+          "grade": "B",
+          "score": 6.5,
+          "alt": "290+"
+        }
+      ],
+      "game": "WAS@MIN",
+      "id": "2026-w16-1798324526-4",
+      "placed_at": "2026-12-26T17:35:26.317573-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 215,
       "note": "Claude weekly pick"
     }
   ],
@@ -27188,6 +27253,45 @@
       "note": "Claude weekly pick",
       "superseded_at": "2026-12-19T08:01:44.815347-05:00",
       "superseded_reason": "late change before kickoff"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Ted Hurst III",
+          "player_id": "00-0041048",
+          "team": "TB",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 41.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        },
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w16-1798214121-5",
+      "placed_at": "2026-12-25T10:55:21.181361-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 264,
+      "note": "Claude weekly pick",
+      "superseded_at": "2026-12-26T17:35:26.317573-05:00",
+      "superseded_reason": "late change before kickoff"
     }
   ],
   "week_budgets": {
@@ -27895,6 +27999,16 @@
       "stake": 5,
       "from": "RJ Harvey UNDER 18.5",
       "to": "Ashton Jeanty OVER 27.5",
+      "reason": "plan now focuses on A/B picks (this one is a C)"
+    },
+    {
+      "at": "2026-12-26T17:35-05:00",
+      "week": 16,
+      "game": "parlay leg",
+      "kind": "parlay",
+      "stake": 5,
+      "from": "Ted Hurst III UNDER 41.5",
+      "to": "parlay cancelled",
       "reason": "plan now focuses on A/B picks (this one is a C)"
     }
   ]
