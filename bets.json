@@ -22554,6 +22554,464 @@
       "week": 16,
       "odds": 215,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 40,
+      "legs": [
+        {
+          "player": "Sean Tucker",
+          "player_id": "00-0038951",
+          "team": "TB",
+          "opp": "ATL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 4.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.6
+        }
+      ],
+      "game": "TB@ATL",
+      "id": "2026-w16-1798384704-1",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 35,
+      "legs": [
+        {
+          "player": "Omarion Hampton",
+          "player_id": "00-0040666",
+          "team": "LAC",
+          "opp": "MIA",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 74.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.3
+        }
+      ],
+      "game": "LAC@MIA",
+      "id": "2026-w16-1798384704-2",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "PIT",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 236.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.2
+        }
+      ],
+      "game": "CAR@PIT",
+      "id": "2026-w16-1798384704-3",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "PIT",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 209.5,
+          "odds": -190,
+          "grade": "B",
+          "score": 7.2,
+          "alt": "210+"
+        }
+      ],
+      "game": "CAR@PIT",
+      "id": "2026-w16-1798384704-4",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -190,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bryce Young",
+          "player_id": "00-0039150",
+          "team": "CAR",
+          "opp": "PIT",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 274.5,
+          "odds": 195,
+          "grade": "B",
+          "score": 7.2,
+          "alt": "275+"
+        }
+      ],
+      "game": "CAR@PIT",
+      "id": "2026-w16-1798384704-5",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 195,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Eli Raridon",
+          "player_id": "00-0041395",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 22.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.1
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-6",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Eli Raridon",
+          "player_id": "00-0041395",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -135,
+          "grade": "B",
+          "score": 7.1,
+          "alt": "20+"
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-7",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -135,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Eli Raridon",
+          "player_id": "00-0041395",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": 140,
+          "grade": "B",
+          "score": 7.1,
+          "alt": "30+"
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-8",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 140,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 31.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.0
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-9",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 24.5,
+          "odds": -250,
+          "grade": "B",
+          "score": 7.0,
+          "alt": "25+"
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-10",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -250,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Hunter Henry",
+          "player_id": "00-0033090",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 39.5,
+          "odds": 225,
+          "grade": "B",
+          "score": 7.0,
+          "alt": "40+"
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-11",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 225,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CLE",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "CLE@BAL",
+      "id": "2026-w16-1798384704-12",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Spencer Rattler",
+          "player_id": "00-0039376",
+          "team": "NO",
+          "opp": "ARI",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 18.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.7
+        }
+      ],
+      "game": "ARI@NO",
+      "id": "2026-w16-1798384704-13",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "MIA",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 61.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "LAC@MIA",
+      "id": "2026-w16-1798384704-14",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 10,
+      "legs": [
+        {
+          "player": "Romeo Doubs",
+          "player_id": "00-0037816",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 23.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-15",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Romeo Doubs",
+          "player_id": "00-0037816",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 19.5,
+          "odds": -145,
+          "grade": "B",
+          "score": 6.3,
+          "alt": "20+"
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-16",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -145,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Romeo Doubs",
+          "player_id": "00-0037816",
+          "team": "NE",
+          "opp": "NYJ",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 29.5,
+          "odds": 135,
+          "grade": "B",
+          "score": 6.3,
+          "alt": "30+"
+        }
+      ],
+      "game": "NE@NYJ",
+      "id": "2026-w16-1798384704-17",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": 135,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 15,
+      "legs": [
+        {
+          "player": "Rico Dowdle",
+          "player_id": "00-0036139",
+          "team": "PIT",
+          "opp": "CAR",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.1
+        }
+      ],
+      "game": "CAR@PIT",
+      "id": "2026-w16-1798384704-18",
+      "placed_at": "2026-12-27T10:18:24.803020-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
