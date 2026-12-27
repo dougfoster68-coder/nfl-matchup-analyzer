@@ -23362,6 +23362,156 @@
       "week": 16,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Ryan Flournoy",
+          "player_id": "00-0039410",
+          "team": "DAL",
+          "opp": "JAX",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 30.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 6.0
+        }
+      ],
+      "game": "JAX@DAL",
+      "id": "2026-w16-1798413994-1",
+      "placed_at": "2026-12-27T18:26:34.468815-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Josh Cameron",
+          "player_id": "00-0041100",
+          "team": "JAX",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 16.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.6
+        }
+      ],
+      "game": "JAX@DAL",
+      "id": "2026-w16-1798413994-2",
+      "placed_at": "2026-12-27T18:26:34.468815-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Brevyn Spann-Ford",
+          "player_id": "00-0039530",
+          "team": "DAL",
+          "opp": "JAX",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 17.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.4
+        }
+      ],
+      "game": "JAX@DAL",
+      "id": "2026-w16-1798413994-3",
+      "placed_at": "2026-12-27T18:26:34.468815-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Brian Thomas Jr.",
+          "player_id": "00-0039893",
+          "team": "JAX",
+          "opp": "DAL",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 13.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.2
+        }
+      ],
+      "game": "JAX@DAL",
+      "id": "2026-w16-1798413994-4",
+      "placed_at": "2026-12-27T18:26:34.468815-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "J.K. Dobbins",
+          "player_id": "00-0036158",
+          "team": "JAX",
+          "opp": "DAL",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 31.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 5.0
+        }
+      ],
+      "game": "JAX@DAL",
+      "id": "2026-w16-1798413994-5",
+      "placed_at": "2026-12-27T18:26:34.468815-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Bhayshul Tuten",
+          "player_id": "00-0040719",
+          "team": "JAX",
+          "opp": "DAL",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 71.5,
+          "odds": -110,
+          "grade": "C",
+          "score": 4.5
+        }
+      ],
+      "game": "JAX@DAL",
+      "id": "2026-w16-1798413994-6",
+      "placed_at": "2026-12-27T18:26:34.468815-05:00",
+      "season": 2026,
+      "week": 16,
+      "odds": -110,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
