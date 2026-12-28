@@ -2873,15 +2873,15 @@
    "player_id": "00-0039923",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 224.5,
-   "pick": "UNDER 224.5",
+   "line": 223.5,
+   "pick": "UNDER 223.5",
    "score": 3.6,
    "grade": "D",
    "p_over": 0.46,
    "proj": 216.3,
    "line_hits": "5/10",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0039923|rushing_yards": {
    "game": "NYG@DET",
@@ -2900,7 +2900,7 @@
    "proj": 13.6,
    "line_hits": "5/10",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0039384|rushing_yards": {
    "game": "NYG@DET",
@@ -2922,7 +2922,7 @@
     "Line 23.5 vs 14 L9 avg \u2014 gap this big usually means the book knows about an injury or role change",
     "Model likes the under on old usage, but carries rose to 7.3/game"
    ],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0039384|receiving_yards": {
    "game": "NYG@DET",
@@ -2933,15 +2933,15 @@
    "player_id": "00-0039384",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 7.5,
-   "pick": "OVER 7.5",
-   "score": 2.8,
+   "line": 8.5,
+   "pick": "OVER 8.5",
+   "score": 2.3,
    "grade": "D",
-   "p_over": 0.57,
+   "p_over": 0.53,
    "proj": 9.2,
    "line_hits": "3/9",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0040715|rushing_yards": {
    "game": "NYG@DET",
@@ -2952,15 +2952,15 @@
    "player_id": "00-0040715",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 48.5,
-   "pick": "UNDER 48.5",
-   "score": 2.7,
+   "line": 47.5,
+   "pick": "UNDER 47.5",
+   "score": 2.6,
    "grade": "D",
-   "p_over": 0.42,
+   "p_over": 0.43,
    "proj": 42.4,
    "line_hits": "8/11",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0040715|receiving_yards": {
    "game": "NYG@DET",
@@ -2979,7 +2979,7 @@
    "proj": 15.4,
    "line_hits": "6/11",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0039337|receiving_yards": {
    "game": "NYG@DET",
@@ -2998,7 +2998,7 @@
    "proj": 61.7,
    "line_hits": "6/14",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0041042|receiving_yards": {
    "game": "NYG@DET",
@@ -3009,15 +3009,15 @@
    "player_id": "00-0041042",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 38.5,
-   "pick": "UNDER 38.5",
-   "score": 5.0,
+   "line": 37.5,
+   "pick": "UNDER 37.5",
+   "score": 4.8,
    "grade": "C",
-   "p_over": 0.44,
+   "p_over": 0.46,
    "proj": 33.3,
    "line_hits": "5/14",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0037838|receiving_yards": {
    "game": "NYG@DET",
@@ -3036,7 +3036,7 @@
    "proj": 55.5,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0033106|passing_yards": {
    "game": "NYG@DET",
@@ -3047,15 +3047,15 @@
    "player_id": "00-0033106",
    "pos": "QB",
    "stat": "passing_yards",
-   "line": 255.5,
-   "pick": "OVER 255.5",
-   "score": 4.3,
+   "line": 258.5,
+   "pick": "OVER 258.5",
+   "score": 3.2,
    "grade": "D",
-   "p_over": 0.54,
+   "p_over": 0.53,
    "proj": 264.6,
-   "line_hits": "10/14",
+   "line_hits": "9/14",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0033106|rushing_yards": {
    "game": "NYG@DET",
@@ -3074,7 +3074,7 @@
    "proj": 5.1,
    "line_hits": "8/14",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0039139|rushing_yards": {
    "game": "NYG@DET",
@@ -3085,15 +3085,15 @@
    "player_id": "00-0039139",
    "pos": "RB",
    "stat": "rushing_yards",
-   "line": 106.5,
-   "pick": "UNDER 106.5",
+   "line": 107.5,
+   "pick": "UNDER 107.5",
    "score": 3.7,
    "grade": "D",
    "p_over": 0.39,
    "proj": 92.9,
    "line_hits": "7/13",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0039139|receiving_yards": {
    "game": "NYG@DET",
@@ -3104,15 +3104,15 @@
    "player_id": "00-0039139",
    "pos": "RB",
    "stat": "receiving_yards",
-   "line": 36.5,
-   "pick": "UNDER 36.5",
-   "score": 2.9,
+   "line": 35.5,
+   "pick": "UNDER 35.5",
+   "score": 2.8,
    "grade": "D",
-   "p_over": 0.47,
+   "p_over": 0.48,
    "proj": 33.9,
    "line_hits": "6/13",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0033873|passing_yards": {
    "game": "SF@KC",
@@ -5410,15 +5410,15 @@
    "player_id": "00-0036963",
    "pos": "WR",
    "stat": "receiving_yards",
-   "line": 70.5,
-   "pick": "UNDER 70.5",
-   "score": 3.9,
+   "line": 69.5,
+   "pick": "UNDER 69.5",
+   "score": 3.7,
    "grade": "D",
-   "p_over": 0.44,
+   "p_over": 0.45,
    "proj": 64.0,
    "line_hits": "7/14",
    "traps": [],
-   "captured_at": "2026-12-27T18:26-05:00"
+   "captured_at": "2026-12-27T22:04-05:00"
   },
   "00-0039405|receiving_yards": {
    "game": "HOU@PHI",
