@@ -23512,6 +23512,473 @@
       "week": 16,
       "odds": -110,
       "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.0
+        }
+      ],
+      "game": "BAL@CIN",
+      "id": "2026-w17-1798757473-1",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "straight",
+      "stake": 20,
+      "legs": [
+        {
+          "player": "Justice Hill",
+          "player_id": "00-0034975",
+          "team": "BAL",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 20.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.3
+        }
+      ],
+      "game": "BAL@CIN",
+      "id": "2026-w17-1798757473-2",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": -110,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "D'Andre Swift",
+          "player_id": "00-0036275",
+          "team": "CHI",
+          "opp": "DET",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 72.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.4
+        },
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "NE",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 24.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.3
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-3",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "George Kittle",
+          "player_id": "00-0033288",
+          "team": "SF",
+          "opp": "PHI",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 56.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.8
+        },
+        {
+          "player": "Daniel Jones",
+          "player_id": "00-0035710",
+          "team": "ATL",
+          "opp": "NO",
+          "stat": "passing_yards",
+          "side": "under",
+          "line": 224.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.5
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-4",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.0
+        },
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "KC",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-5",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "Jeremiyah Love",
+          "player_id": "00-0041027",
+          "team": "ARI",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 60.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        },
+        {
+          "player": "Josh Jacobs",
+          "player_id": "00-0035700",
+          "team": "GB",
+          "opp": "HOU",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 64.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-6",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 264,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "D'Andre Swift",
+          "player_id": "00-0036275",
+          "team": "CHI",
+          "opp": "DET",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 72.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.4
+        },
+        {
+          "player": "Daniel Jones",
+          "player_id": "00-0035710",
+          "team": "ATL",
+          "opp": "NO",
+          "stat": "passing_yards",
+          "side": "under",
+          "line": 224.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.5
+        },
+        {
+          "player": "Jeremiyah Love",
+          "player_id": "00-0041027",
+          "team": "ARI",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 60.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-7",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "NE",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 24.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.3
+        },
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.0
+        },
+        {
+          "player": "Josh Jacobs",
+          "player_id": "00-0035700",
+          "team": "GB",
+          "opp": "HOU",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 64.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-8",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "George Kittle",
+          "player_id": "00-0033288",
+          "team": "SF",
+          "opp": "PHI",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 56.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.8
+        },
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "KC",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        },
+        {
+          "player": "D'Andre Swift",
+          "player_id": "00-0036275",
+          "team": "CHI",
+          "opp": "DET",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 72.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.4
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-9",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 596,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "D'Andre Swift",
+          "player_id": "00-0036275",
+          "team": "CHI",
+          "opp": "DET",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 72.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 9.4
+        },
+        {
+          "player": "George Kittle",
+          "player_id": "00-0033288",
+          "team": "SF",
+          "opp": "PHI",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 56.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 7.8
+        },
+        {
+          "player": "Derrick Henry",
+          "player_id": "00-0032764",
+          "team": "BAL",
+          "opp": "CIN",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 8.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.0
+        },
+        {
+          "player": "Jeremiyah Love",
+          "player_id": "00-0041027",
+          "team": "ARI",
+          "opp": "LV",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 60.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-10",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 1228,
+      "note": "Claude weekly pick"
+    },
+    {
+      "kind": "parlay",
+      "stake": 5,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "player_id": "00-0040730",
+          "team": "DEN",
+          "opp": "NE",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 24.5,
+          "odds": -110,
+          "grade": "A",
+          "score": 8.3
+        },
+        {
+          "player": "Daniel Jones",
+          "player_id": "00-0035710",
+          "team": "ATL",
+          "opp": "NO",
+          "stat": "passing_yards",
+          "side": "under",
+          "line": 224.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 7.5
+        },
+        {
+          "player": "Ladd McConkey",
+          "player_id": "00-0039915",
+          "team": "LAC",
+          "opp": "KC",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 57.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.9
+        },
+        {
+          "player": "Josh Jacobs",
+          "player_id": "00-0035700",
+          "team": "GB",
+          "opp": "HOU",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 64.5,
+          "odds": -110,
+          "grade": "B",
+          "score": 6.6
+        }
+      ],
+      "game": "multi",
+      "id": "2026-w17-1798757473-11",
+      "placed_at": "2026-12-31T17:51:13.735509-05:00",
+      "season": 2026,
+      "week": 17,
+      "odds": 1228,
+      "note": "Claude weekly pick"
     }
   ],
   "superseded": [
@@ -28265,7 +28732,8 @@
     "13": 482.99,
     "14": 371.71,
     "15": 480.51,
-    "16": 594.31
+    "16": 594.31,
+    "17": 506.14
   },
   "note": "Bankroll starts in week 1: weeks 1-3 are simulated backtests (flagged backtest); week-4 stakes were rescaled x1.76902 to the week-4 starting bankroll (originals in stake_original).",
   "changes": [
