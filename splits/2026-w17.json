@@ -276,6 +276,14 @@
      "bets_b": 57,
      "money_a": 48,
      "money_b": 52
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 6.5,
+     "bets_a": 44,
+     "bets_b": 56,
+     "money_a": 49,
+     "money_b": 51
     }
    ],
    "total": [
@@ -396,6 +404,14 @@
      "line": 43.5,
      "bets_a": 64,
      "bets_b": 36,
+     "money_a": 74,
+     "money_b": 26
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 43.5,
+     "bets_a": 65,
+     "bets_b": 35,
      "money_a": 74,
      "money_b": 26
     }
@@ -764,6 +780,14 @@
      "bets_b": 45,
      "money_a": 64,
      "money_b": 36
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": -3.5,
+     "bets_a": 56,
+     "bets_b": 44,
+     "money_a": 64,
+     "money_b": 36
     }
    ],
    "total": [
@@ -878,6 +902,14 @@
      "bets_b": 41,
      "money_a": 74,
      "money_b": 26
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 40.5,
+     "bets_a": 59,
+     "bets_b": 41,
+     "money_a": 73,
+     "money_b": 27
     }
    ]
   },
@@ -995,6 +1027,14 @@
      "bets_b": 56,
      "money_a": 50,
      "money_b": 50
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": -3.5,
+     "bets_a": 45,
+     "bets_b": 55,
+     "money_a": 49,
+     "money_b": 51
     }
    ],
    "total": [
@@ -1093,6 +1133,14 @@
      "bets_b": 35,
      "money_a": 68,
      "money_b": 32
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 38.5,
+     "bets_a": 65,
+     "bets_b": 35,
+     "money_a": 67,
+     "money_b": 33
     }
    ],
    "moneyline": [
@@ -1159,6 +1207,14 @@
      "bets_b": 14,
      "money_a": 88,
      "money_b": 12
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": null,
+     "bets_a": 87,
+     "bets_b": 13,
+     "money_a": 89,
+     "money_b": 11
     }
    ]
   },
@@ -1276,6 +1332,14 @@
      "bets_b": 25,
      "money_a": 80,
      "money_b": 20
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": null,
+     "bets_a": 75,
+     "bets_b": 25,
+     "money_a": 81,
+     "money_b": 19
     }
    ],
    "spread": [
@@ -1504,6 +1568,14 @@
      "bets_b": 28,
      "money_a": 66,
      "money_b": 34
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 38.5,
+     "bets_a": 71,
+     "bets_b": 29,
+     "money_a": 65,
+     "money_b": 35
     }
    ]
   },
@@ -1717,6 +1789,14 @@
      "line": 3.0,
      "bets_a": 59,
      "bets_b": 41,
+     "money_a": 61,
+     "money_b": 39
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 3.0,
+     "bets_a": 58,
+     "bets_b": 42,
      "money_a": 61,
      "money_b": 39
     }
@@ -1950,6 +2030,14 @@
      "bets_b": 28,
      "money_a": 73,
      "money_b": 27
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": -15.5,
+     "bets_a": 73,
+     "bets_b": 27,
+     "money_a": 74,
+     "money_b": 26
     }
    ],
    "total": [
@@ -2396,6 +2484,14 @@
      "bets_b": 20,
      "money_a": 81,
      "money_b": 19
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": null,
+     "bets_a": 80,
+     "bets_b": 20,
+     "money_a": 80,
+     "money_b": 20
     }
    ],
    "spread": [
@@ -2502,6 +2598,14 @@
      "bets_b": 36,
      "money_a": 66,
      "money_b": 34
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": -2.5,
+     "bets_a": 64,
+     "bets_b": 36,
+     "money_a": 64,
+     "money_b": 36
     }
    ],
    "total": [
@@ -2616,6 +2720,14 @@
      "bets_b": 42,
      "money_a": 70,
      "money_b": 30
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 45.5,
+     "bets_a": 58,
+     "bets_b": 42,
+     "money_a": 69,
+     "money_b": 31
     }
    ]
   },
@@ -2839,6 +2951,14 @@
      "bets_b": 62,
      "money_a": 48,
      "money_b": 52
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": -3.5,
+     "bets_a": 38,
+     "bets_b": 62,
+     "money_a": 49,
+     "money_b": 51
     }
    ],
    "total": [
@@ -3062,6 +3182,14 @@
      "bets_b": 22,
      "money_a": 80,
      "money_b": 20
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": -4.5,
+     "bets_a": 79,
+     "bets_b": 21,
+     "money_a": 80,
+     "money_b": 20
     }
    ],
    "total": [
@@ -3144,6 +3272,14 @@
      "bets_b": 49,
      "money_a": 65,
      "money_b": 35
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 46.5,
+     "bets_a": 52,
+     "bets_b": 48,
+     "money_a": 63,
+     "money_b": 37
     }
    ]
   },
@@ -3245,6 +3381,14 @@
      "bets_b": 77,
      "money_a": 50,
      "money_b": 50
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": null,
+     "bets_a": 23,
+     "bets_b": 77,
+     "money_a": 49,
+     "money_b": 51
     }
    ],
    "spread": [
@@ -3359,6 +3503,14 @@
      "bets_b": 17,
      "money_a": 78,
      "money_b": 22
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 6.0,
+     "bets_a": 83,
+     "bets_b": 17,
+     "money_a": 79,
+     "money_b": 21
     }
    ],
    "total": [
@@ -3481,6 +3633,14 @@
      "bets_b": 34,
      "money_a": 68,
      "money_b": 32
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 48.5,
+     "bets_a": 67,
+     "bets_b": 33,
+     "money_a": 69,
+     "money_b": 31
     }
    ]
   },
@@ -3728,6 +3888,14 @@
      "bets_b": 29,
      "money_a": 52,
      "money_b": 48
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 37.5,
+     "bets_a": 71,
+     "bets_b": 29,
+     "money_a": 52,
+     "money_b": 48
     }
    ]
   },
@@ -3837,6 +4005,14 @@
      "bets_b": 11,
      "money_a": 85,
      "money_b": 15
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": null,
+     "bets_a": 89,
+     "bets_b": 11,
+     "money_a": 86,
+     "money_b": 14
     }
    ],
    "spread": [
@@ -4073,6 +4249,14 @@
      "bets_b": 50,
      "money_a": 46,
      "money_b": 54
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 38.5,
+     "bets_a": 52,
+     "bets_b": 48,
+     "money_a": 48,
+     "money_b": 52
     }
    ]
   },
@@ -4188,6 +4372,14 @@
      "line": 3.5,
      "bets_a": 30,
      "bets_b": 70,
+     "money_a": 31,
+     "money_b": 69
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 3.5,
+     "bets_a": 31,
+     "bets_b": 69,
      "money_a": 31,
      "money_b": 69
     }
@@ -4312,6 +4504,14 @@
      "bets_b": 34,
      "money_a": 57,
      "money_b": 43
+    },
+    {
+     "at": "2027-01-02T14:28+00:00",
+     "line": 41.5,
+     "bets_a": 67,
+     "bets_b": 33,
+     "money_a": 58,
+     "money_b": 42
     }
    ]
   }
